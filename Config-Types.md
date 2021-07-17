@@ -31,6 +31,6 @@ As with the supplemental files, these can be placed in any sub-folder of `bepine
 You can have as many of these files as you want.
 
 | Config type | File Name Pattern | Auto-generated | Example |
-| --- | --- | --- |--- | --- |
+| --- | --- | --- |--- |
 | CharacterDrop | drop_that.character_drop_list.*.cfg | no | drop_that.character_drop_list.CoolestCharacterDropLists.cfg |
 | DropTable | drop_that.drop_table_list.*.cfg | no | drop_that.drop_table_list.WonderfulDropTableLists.cfg |
