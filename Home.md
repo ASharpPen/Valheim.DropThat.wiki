@@ -10,8 +10,8 @@ A pretty comprehensive guide for prefabs can be found [here](https://gist.github
 
 - Override any existing potential drop of a mob, by specifying the index (0 based) of the item you want changed.
 - Add as many additional drops with their own drop chance or drop range as you want
-- Discard all existing drop tables
-- Discard all existing drop tables for entities modified.
+- Discard existing drop tables
+- Discard existing drop tables for entities modified.
 - Configuration templates, for easy extension.
 - Add conditions for when a mob should drop an item
 - Server-side configs
@@ -21,3 +21,16 @@ A pretty comprehensive guide for prefabs can be found [here](https://gist.github
 - Performance improvements
 	- Drop stacks instead of individual items. Want to have a stack of coins, that isn't a massive lag tower of individual coins?
 	- Limit max amount to avoid those pesky world-crashing level 10 trolls.
+
+# Client / Server
+
+Drop That needs to be installed on all clients and on server to work.
+
+From v1.4.0 clients will request the configurations currently loaded by the server, and use those without affecting the clients config files.
+This means you should be able to have server-specific configurations, and the client can have its own setup for singleplayer.
+	- [Epic Loot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot/) (Experimental as it is in beta. Tested against v0.8.2)
+- Performance improvements
+	- Drop stacks instead of individual items. Want to have a stack of coins, that isn't a massive lag tower of individual coins?
+	- Limit max amount to avoid those pesky world-crashing level 10 trolls.
+
+# FAQ
