@@ -22,9 +22,8 @@
 	- [Example](Epic-Loot-Integration#Example)
 	- [Config Options](Epic-Loot-Integration#Config-Options)
 - [Creature Level and Loot Control](creature-level-and-loot-integration)
-	
-
- - [CharacterDrop]()
+	- [Example](creature-level-and-loot-integration#example)
+	- [CharacterDrop Config Options](creature-level-and-loot-integration#characterdrop-config-options)
 	- [Field Options](creature-level-and-loot-control-integration#field-options)
 		- [Boss Affixes](creature-level-and-loot-control-integration#boss-affixes)
 		- [Extra Effects](creature-level-and-loot-control-integration#extra-effects)
