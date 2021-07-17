@@ -22,6 +22,15 @@ A pretty comprehensive guide for prefabs can be found [here](https://gist.github
 	- Drop stacks instead of individual items. Want to have a stack of coins, that isn't a massive lag tower of individual coins?
 	- Limit max amount to avoid those pesky world-crashing level 10 trolls.
 
+# How does it work?
+
+When a world is entered, or a server is started, Drop That! loads all its configuration files. Whenever a creature, chest or other entity with a supported drop system is then in need of its drop table, Drop That intercepts and modifies the possible results.
+
+The modification happens in multiple stages.
+- It modifies the possible drops themselves, and figures out how to associate its configurations with each individual drop.
+- When it's time to create the drops, the possible drops are filtered by the assigned conditions.
+- After a drop has been created, the drop is modified accordingly. Eg. make it into an Epic Loot item or set the item level.
+
 # Client / Server
 
 Drop That needs to be installed on all clients and on server to work.
