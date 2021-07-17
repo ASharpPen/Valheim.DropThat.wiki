@@ -5,11 +5,11 @@
 - [FAQ](Home#faq)
 
 ### [Config Types](Config-Types)
-- [General](General-Config)
-- [CharacterDrop]()
+- [General](General-Configuration)
+- [CharacterDrop](CharacterDrop-Configuration)
 	
-- [DropTable]()
-	- 
+- [DropTable](DropTable-Configuration)
+	
 
 ### Mod-specific Configuration
 - [Epic Loot](Epic-Loot-Integration)
