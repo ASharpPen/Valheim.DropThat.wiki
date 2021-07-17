@@ -38,9 +38,5 @@ Drop That needs to be installed on all clients and on server to work.
 
 From v1.4.0 clients will request the configurations currently loaded by the server, and use those without affecting the clients config files.
 This means you should be able to have server-specific configurations, and the client can have its own setup for singleplayer.
-	- [Epic Loot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot/) (Experimental as it is in beta. Tested against v0.8.2)
-- Performance improvements
-	- Drop stacks instead of individual items. Want to have a stack of coins, that isn't a massive lag tower of individual coins?
-	- Limit max amount to avoid those pesky world-crashing level 10 trolls.
 
 # FAQ
