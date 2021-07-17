@@ -42,8 +42,8 @@
 
 ### [Data](Data)
  - [CharacterDrop default drops](Data-CharacterDrop-Default-Drops)
- - [CharacterDrop default items]()
- - [DropTable defaults for prefabs]()
- - [DropTable defaults for locations]()
- - [DropTable defaults for dungeons]()
- - [Locations]()
+ - [CharacterDrop default items](Data-CharacterDrop-Default-Items)
+ - [DropTable defaults for prefabs](Data-DropTable-Default-Prefabs)
+ - [DropTable defaults for locations](Data-DropTable-Default-Locations)
+ - [DropTable defaults for dungeons](Data-DropTable-Default-Dungeons)
+ - [Locations](Data-Locations)
