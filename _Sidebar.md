@@ -28,6 +28,7 @@
 		- [Boss Affixes](creature-level-and-loot-control-integration#boss-affixes)
 		- [Extra Effects](creature-level-and-loot-control-integration#extra-effects)
 		- [Infusions](creature-level-and-loot-control-integration#infusions)
+- [Spawn That](Spawn-That-Integration)
 
 ### [Field Options](field-options)
 - [Biomes](field-options#biomes)
