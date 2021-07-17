@@ -18,6 +18,7 @@ A pretty comprehensive guide for prefabs can be found [here](https://gist.github
 - Adds mod specific options for: 
 	- [Creature Level and Loot Control](https://valheim.thunderstore.io/package/Smoothbrain/CreatureLevelAndLootControl/)
 	- [Epic Loot](https://valheim.thunderstore.io/package/RandyKnapp/EpicLoot/) (Experimental as it is in beta. Tested against v0.8.2)
+	- [Spawn That!](https://valheim.thunderstore.io/package/ASharpPen/Spawn_That/)
 - Performance improvements
 	- Drop stacks instead of individual items. Want to have a stack of coins, that isn't a massive lag tower of individual coins?
 	- Limit max amount to avoid those pesky world-crashing level 10 trolls.
