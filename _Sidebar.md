@@ -12,7 +12,10 @@
 	- [Supplemental Files](CharacterDrop-Configuration#Supplemental-Files)
 	- [Lists](CharacterDrop-Configuration#Named-Lists)
 - [DropTable](DropTable-Configuration)
-	
+	- [Example](DropTable-Configuration#Example)
+	- [Config Options](DropTable-Configuration#Config-Options)
+	- [Supplemental Files](DropTable-Configuration#Supplemental-Files)
+	- [Lists](DropTable-Configuration#Named-Lists)
 
 ### Mod-specific Configuration
 - [Epic Loot](Epic-Loot-Integration)
