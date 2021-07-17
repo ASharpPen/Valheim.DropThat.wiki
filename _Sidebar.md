@@ -33,8 +33,12 @@
 - [Biomes](field-options#biomes)
 - [Global Keys](field-options#global-keys)
 - [Environments](field-options#environments)
+- [Creature State](field-options#creature-state)
 - [Factions](field-options#factions)
+- [Damage Types](field-options#damage-types)
+- [Skill Types](field-options#skill-types)
 - [Status Effects](field-options#status-effects)
+- [Entity Types](field-options#entity-types)
 
 ### [Data](Data)
  - [CharacterDrop default drops](Data-CharacterDrop-Default-Drops)
