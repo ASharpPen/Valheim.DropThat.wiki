@@ -77,7 +77,7 @@ ConditionBiomes = Blackforest, Meadows
 
 | Setting | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- |
-| [PrefabName](#config-drop-options-PrefabName) | string | | RawMeat | Name of prefab to drop. Does not need to be an item |
+| <a href="#prefab-name">PrefabName</a> | string | | RawMeat | Name of prefab to drop. Does not need to be an item |
 | [EnableConfig](#config-drop-options-EnableConfig) | bool | true | false | Enable/disable this specific drop configuration. Does NOT disable the drop itself |
 | [SetAmountMin](#config-drop-options-SetAmountMin) | int | 1 | 5 | Minimum amount dropped at a time. Must be 1 or greater |
 | [SetAmountMax](#config-drop-options-SetAmountMax) | int | 1 | 8 | Maximum amount dropped at a time. Must be 1 or greater |
