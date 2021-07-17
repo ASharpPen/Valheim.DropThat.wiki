@@ -10,6 +10,7 @@
 	- [Example](CharacterDrop-Configuration#Example)
 	- [Config Options](CharacterDrop-Configuration#Config-Options)
 	- [Supplemental Files](CharacterDrop-Configuration#Supplemental-Files)
+	- [Lists](CharacterDrop-Configuration#Named-Lists)
 - [DropTable](DropTable-Configuration)
 	
 
