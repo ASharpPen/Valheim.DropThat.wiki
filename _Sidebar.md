@@ -31,7 +31,7 @@
 - [Factions](field-options#factions)
 - [Status Effects](field-options#status-effects)
 
-### Data
+### [Data](Data)
  - [CharacterDrop default drops](Data-CharacterDrop-Default-Drops)
  - [CharacterDrop default items]()
  - [DropTable defaults for prefabs]()
