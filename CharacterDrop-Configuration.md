@@ -1,5 +1,7 @@
 CharacterDrop templates are managed through the `drop_that.character_drop.cfg` file. 
 
+Generally all creatures will use the CharacterDrop system for their loot tables. Only a few outliers such as birds will use a different system.
+
 Templates are configured by creating sections as follows:
 
 ``` INI
@@ -8,13 +10,20 @@ Templates are configured by creating sections as follows:
 # ...
 
 [<PrefabName>.<DropIndex>]
-# Drop setting here
+# Individual drop settings here
 # ...
 ```
 
-and then following that with a section for each individual drop.
+`PrefabName` is the name of the creature to modify, and the `DropIndex` is a value from 0 and up, which indicates where to place the drop in the loot table. If an index matches an existing one, it will override. This is how existing drops can be replaced on an individual level. Eg., if you only want to modify the meat drop of a boar, you just need a section `[Boar.0]`.
+
+Multiple drops for a mob can be modified by repeating the `[<PrefabName>.<DropIndex>]`, using the same name and a different index.
+
+Any settings not specified will automatically use the defaults listed in the tables below. This also means they do not need to be specified in the file unless they are different from the default.
+
+Eg. the minimum required setup for adding an item drop to a boar is this:
 ```INI
-[<PrefabName>.<DropIndex>]
+[Boar.123]
+PrefabName = Entrails
 ```
 
 ## Example
@@ -68,3 +77,35 @@ ConditionBiomes = Blackforest, Meadows
 
 | Setting | Type | Default | Example | Description |
 | --- | --- | --- | --- | --- |
+| PrefabName | string | | RawMeat | Name of prefab to drop. Does not need to be an item |
+| EnableConfig | bool | true | false | Enable/disable this specific drop configuration. Does NOT disable the drop itself |
+| SetAmountMin | int | 1 | 5 | Minimum amount dropped at a time. Must be 1 or greater |
+| SetAmountMax | int | 1 | 8 | Maximum amount dropped at a time. Must be 1 or greater |
+| SetChanceToDrop | float | 100 | 37.5 | Chance to drop. Range 0 to 100 |
+| SetDropOnePerPlayer | bool | false | true | If set, will drop one of this prefab per player. Ignoring other factors such as SetAmountMin / SetAmountMax |
+| SetScaleByLevel | bool | true | false | Toggles dropped amount being scaled by level of mob. Be aware, this scales up very quickly and may cause issues when dropping many items. |
+| SetQualityLevel | int | -1 | 5 | Sets the quality level of the item. If 0 or less, uses default quality level of drop |
+| SetAmountLimit | int | -1 | 100 | Sets an absolute limit to the number of drops. This will stop multipliers from generating more than the amount set in this condition. Ignored if 0 or less |
+| SetAutoStack | bool | false | true | If true, will attempt to stack items before dropping them. This means the item generation will only be run once per stack |
+| ConditionMinLevel | int | -1 | 1 | Minimum level of mob for which prefab drops |
+| ConditionMaxLevel | int | -1 | 3 | Maximum level of mob for which item drops |
+| ConditionNotDay | bool | false | true | If true, will not drop during daytime |
+| ConditionNotAfternoon | bool | false | true | If true, will not drop during afternoon |
+| ConditionNotNight | bool | false | true | If true, will not drop during afternoon |
+| ConditionEnvironments | string | | Misty, Thunderstorm | Array of environment names that allow the item to drop while they are active. Leave empty to always allow |
+| ConditionGlobalKeys | string | | defeated_eikthyr, defeated_gdking | Array of global keys names that allow the item to drop while they are active. Leave empty to always allow |
+| ConditionBiomes | string | | Meadows, Swamp | Array of biome names that allow the item to drop while they are active. Leave empty to always allow |
+| ConditionCreatureStates | string | | Tamed, Event | Array of creature states for which the item drop. If empty, allows all |
+| ConditionNotCreatureStates | string | | Tamed, Event | Array of creature states for which the item will not drop. If empty, allows all |
+| ConditionHasItem | string | | skeleton_bow |  Array of items (prefab names) that will enable this drop. If empty, allows all |
+| ConditionFaction | string | | Undead, Boss | Array of factions that will enable this drop. If empty, allows all |
+| ConditionNotFaction | string | | Undead, Boss | Array of factions that will disable this drop. If empty, this condition is ignored |
+| ConditionLocation | string | | Runestone_Boars, FireHole | Array of location names. When mob spawned in one of the listed locations, this drop is enabled |
+| ConditionKilledByDamageType | string | | Blunt, Fire | Array of damage types that will enable this drop, if they were part of the final killing blow. If empty, allows all |
+| ConditionKilledWithStatus | string | | Burning, Smoked | Array of statuses that mob had any of while dying, to enable this drop. If empty, allows all |
+| ConditionKilledWithStatuses | string | | Burning, Smoked | Array of statuses that mob must have had all of while dying, to enable this drop. If empty, allows all |
+| ConditionKilledBySkillType | string | | Swords, Unarmed | Array of skill types that will enable this drop, if they were listed as the skill causing the damage of the final killing blow. If empty, allows all |
+| ConditionKilledByEntityType| string | | Player, Creature, Other | Array of entity types that if causing the last hit, will enable this drop. If empty, this condition is ignored |
+| ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center of map, for drop to be enabled |
+| ConditionDistanceToCenterMax | float | 0 | 3000 | Maximum distance to center of map, within which drop is enabled. 0 means limitless |
+
