@@ -109,3 +109,32 @@ ConditionBiomes = Blackforest, Meadows
 | ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center of map, for drop to be enabled |
 | ConditionDistanceToCenterMax | float | 0 | 3000 | Maximum distance to center of map, within which drop is enabled. 0 means limitless |
 
+## Supplemental Files
+
+By default, Drop That will load additional configurations from configs with names following the pattern `drop_that.character_drop.*.cfg`.
+
+This allows for adding your own custom templates to Drop That. Eg. `drop_that.character_drop.my_custom_configuration.cfg`
+
+The supplemental configuration expects the same structure as `drop_that.character_drop.cfg`.
+
+## Named Lists
+
+When the same set of configurations are needed again and again, named lists can be assigned to entities for use as defaults, instead of having to copy-paste. As with the supplemental files, these can be placed in any sub-folder of bepinex/config.
+
+You can have as many of these files as you want.
+
+Named lists are loaded based on file name pattern `drop_that.character_drop_list.*.cfg` 
+Eg. `drop_that:character_drop_list.my_amazing_lists.cfg`
+
+The format used in the lists is `[<YourListName>.<DropIndex>]`, with the same drop settings as for `drop_that.character_drop.cfg`.
+
+Eg. 
+```INI
+[MyMeatsplosionList.0]
+PrefaName = RawMeat
+SetAmountMin = 100
+SetAmountMax = 500
+
+[MyMeatsplosionList.1]
+PrefaName = RawMeat
+```
