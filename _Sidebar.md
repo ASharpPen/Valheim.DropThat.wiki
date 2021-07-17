@@ -32,7 +32,7 @@
 - [Status Effects](field-options#status-effects)
 
 ### Data
- - [CharacterDrop default drops]()
+ - [CharacterDrop default drops](Data-CharacterDrop-Default-Drops)
  - [CharacterDrop default items]()
  - [DropTable defaults for prefabs]()
  - [DropTable defaults for locations]()
