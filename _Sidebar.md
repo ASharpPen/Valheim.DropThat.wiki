@@ -19,11 +19,11 @@
 
 ### Mod-specific Configuration
 - [Epic Loot](Epic-Loot-Integration)
- - [CharacterDrop]()
- - [DropTable]()
- - [Field Options]()
-  - [Rarity]()
-- [Creature Level and Loot Control]
+	- [Example](Epic-Loot-Integration#Example)
+	- [Config Options](Epic-Loot-Integration#Config-Options)
+- [Creature Level and Loot Control](creature-level-and-loot-integration)
+	
+
  - [CharacterDrop]()
 	- [Field Options](creature-level-and-loot-control-integration#field-options)
 		- [Boss Affixes](creature-level-and-loot-control-integration#boss-affixes)
