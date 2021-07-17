@@ -62,3 +62,35 @@ ConditionDistanceToCenterMin = 3000
 RarityWeightUnique = 1
 UniqueIDs = HeimdallLegs
 ```
+
+## Config Options
+
+| Setting | Type | Default | Example | Description |
+| --- | --- | --- | --- | --- |
+| SetDropMin | int | 1 | 3 | Minimum of randomly selected entries from drop list. Entries can be picked more than once |
+| SetDropMax | int | 1 | 5 | Maximum of randomly selected entries from drop list. Entries can be picked more than once |
+| SetDropChance | float | 100 | 55.5 | Chance to drop anything at all |
+| SetDropOnlyOnce | bool | false | true | If true, will ensure that when selecting entries from drop list, same entry will only be picked once |
+| UseDropList | string | | MyAmazingList | Name of drop list to load for this entity. List items will be overridden by other drops listed here, if index is the same |
+
+## Config Drop Options
+
+| Setting | Type | Default | Example | Description |
+| --- | --- | --- | --- | --- |
+| PrefabName | string | | RawMeat | Name of prefab to drop |
+| EnableConfig | bool | true | false | Toggle this specific config entry on/off |
+| Enable | bool | true | false | Toggle this specific drop. This can be used to disable existing drops |
+| SetAmountMin | int | 1 | 5 | Sets minimum amount pr drop. Behaviour depends on entity and item |
+| SetAmountMax | int | 1 | 5 | Sets maximum amount pr drop. Behaviour depends on entity and item |
+| SetTemplateWeight | float | 1 | 35 | Set weight for this drop. Used to control how likely it is that this item will be selected when rolling for drops. Note, same drop can be selected multiple times during table rolling |
+| ConditionAltitudeMin | float | -10000 | 100 | Minimum distance above or below sea-level for drop to be enabled |
+| ConditionAltitudeMax | float | 10000 | -0.5 | Maximum distance above or below sea-level for drop to be enabled |
+| ConditionBiomes | string | | Meadows, BlackForest | Biomes in which drop is enabled. If empty, condition will be ignored | 
+| ConditionNotDay | bool | false | true | If true, will not drop during daytime |
+| ConditionNotAfternoon | bool | false | true | If true, will not drop during afternoon |
+| ConditionNotNight | bool | false | true | If true, will not drop during afternoon |
+| ConditionEnvironments | string | | Misty, Thunderstorm | Environments that allow the item to drop while they are active. Leave empty to always allow |
+| ConditionGlobalKeys | string | | defeated_eikthyr, defeated_gdking | Global key names that allow the item to drop. Leave empty to always allow |
+| ConditionLocation | string | | Runestone_Boars, FireHole | When entity spawned in one of the listed locations, this drop is enabled |
+| ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center of map, for drop to be enabled |
+| ConditionDistanceToCenterMax | float | 0 | 3000 | Maximum distance to center of map, within which drop is enabled. 0 means limitless |
