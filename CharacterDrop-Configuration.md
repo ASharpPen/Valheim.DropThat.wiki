@@ -124,7 +124,7 @@ When the same set of configurations are needed again and again, named lists can 
 You can have as many of these files as you want.
 
 Named lists are loaded based on file name pattern `drop_that.character_drop_list.*.cfg` 
-Eg. `drop_that:character_drop_list.my_amazing_lists.cfg`
+Eg. `drop_that.character_drop_list.my_amazing_lists.cfg`
 
 The format used in the lists is `[<YourListName>.<DropIndex>]`, with the same drop settings as for `drop_that.character_drop.cfg`.
 
