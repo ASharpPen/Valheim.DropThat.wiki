@@ -7,7 +7,9 @@
 ### [Config Types](Config-Types)
 - [General](General-Configuration)
 - [CharacterDrop](CharacterDrop-Configuration)
-	
+	- [Example](CharacterDrop-Configuration#Example)
+	- [Config Options](CharacterDrop-Configuration#Config-Options)
+	- [Supplemental Files](CharacterDrop-Configuration#Supplemental-Files)
 - [DropTable](DropTable-Configuration)
 	
 
