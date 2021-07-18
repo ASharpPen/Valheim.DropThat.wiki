@@ -5,7 +5,7 @@
 - [FAQ](Home#faq)
 
 ### [Patch Notes](Patch-Notes)
-- [v2.0.0](Patch-Notes#v2.0.0)
+- [v2.0.0](Patch-Notes-v2.0.0)
 
 ### [Config Types](Config-Types)
 - [General](General-Configuration)
