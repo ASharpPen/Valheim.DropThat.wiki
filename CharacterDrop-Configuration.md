@@ -35,7 +35,6 @@ SetAmountMin = 1
 SetAmountMax = 1
 SetChanceToDrop = 1
 SetDropOnePerPlayer = false
-LevelMultiplier = true
 SetScaleByLevel = true
 
 [Draugr.1]
