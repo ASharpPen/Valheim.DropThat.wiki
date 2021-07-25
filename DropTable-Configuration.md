@@ -79,7 +79,6 @@ UniqueIDs = HeimdallLegs
 | --- | --- | --- | --- | --- |
 | PrefabName | string | | RawMeat | Name of prefab to drop |
 | EnableConfig | bool | true | false | Toggle this specific config entry on/off |
-| Enable | bool | true | false | Toggle this specific drop. This can be used to disable existing drops |
 | SetAmountMin | int | 1 | 5 | Sets minimum amount pr drop. Behaviour depends on entity and item |
 | SetAmountMax | int | 1 | 5 | Sets maximum amount pr drop. Behaviour depends on entity and item |
 | SetTemplateWeight | float | 1 | 35 | Set weight for this drop. Used to control how likely it is that this item will be selected when rolling for drops. Note, same drop can be selected multiple times during table rolling |
