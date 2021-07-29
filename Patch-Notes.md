@@ -1,5 +1,14 @@
 
 # Changelog
+- v2.1.0:
+	- Added cllc conditions ConditionWorldLevelMin/Max.
+	- Fixed DropTable SetAmountMin/Max not being used for some entities.
+	- Added fallback for DropTable when other mods take control of the item instantiation. This should reduce compatibility issues, although full functionality is not always possible.
+	- Fixed unmodified DropTable's being affected by Drop That.
+	- Added internal buffer and dispatcher for packages. Should hopefully reduce server lag and disconnects when joining.
+	- Splitting config packages based on type, to reduce risk of them growing too big.
+- v2.0.1:
+	- Fixed potential issue when drop tables woke up before configs were loaded / synced. Default drops will be used for that table until object is reloaded (eg. moving far away and coming back).
 - v2.0.0:
 	- Massive increase in supported loot tables. Finally you can access those seagals!
 	- Breaking change: Configuration renaming and changes
