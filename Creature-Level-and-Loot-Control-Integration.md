@@ -31,6 +31,8 @@ ConditionInfusion = Fire
 | ConditionNotInfusion | string | | Fire, Frost | of creature infusions, for which item will not drop |
 | ConditionExtraEffect | string | | Quick, Curious | Array of creature extra effects, for which item will drop |
 | ConditionNotExtraEffect | string | | Quick, Curious | Array of creature extra effects, for which item will not drop |
+| ConditionWorldLevelMin | int | 0 | 3 | Minimum CLLC world level, for which item will drop |
+| ConditionWorldLevelMax | int | 0 | 5 | Maximum CLLC world level, for which item will drop. 0 or less means no max |
 
 ## Field Options
 
