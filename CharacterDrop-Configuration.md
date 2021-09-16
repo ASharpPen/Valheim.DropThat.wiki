@@ -90,7 +90,7 @@ ConditionBiomes = Blackforest, Meadows
 | ConditionMaxLevel | int | -1 | 3 | Maximum level of mob for which item drops |
 | ConditionNotDay | bool | false | true | If true, will not drop during daytime |
 | ConditionNotAfternoon | bool | false | true | If true, will not drop during afternoon |
-| ConditionNotNight | bool | false | true | If true, will not drop during afternoon |
+| ConditionNotNight | bool | false | true | If true, will not drop during night |
 | ConditionEnvironments | string | | Misty, Thunderstorm | Array of environment names that allow the item to drop while they are active. Leave empty to always allow |
 | ConditionGlobalKeys | string | | defeated_eikthyr, defeated_gdking | Array of global keys names that allow the item to drop while they are active. Leave empty to always allow |
 | ConditionBiomes | string | | Meadows, Swamp | Array of biome names that allow the item to drop while they are active. Leave empty to always allow |
