@@ -87,7 +87,7 @@ UniqueIDs = HeimdallLegs
 | ConditionBiomes | string | | Meadows, BlackForest | Biomes in which drop is enabled. If empty, condition will be ignored | 
 | ConditionNotDay | bool | false | true | If true, will not drop during daytime |
 | ConditionNotAfternoon | bool | false | true | If true, will not drop during afternoon |
-| ConditionNotNight | bool | false | true | If true, will not drop during afternoon |
+| ConditionNotNight | bool | false | true | If true, will not drop during night |
 | ConditionEnvironments | string | | Misty, Thunderstorm | Environments that allow the item to drop while they are active. Leave empty to always allow |
 | ConditionGlobalKeys | string | | defeated_eikthyr, defeated_gdking | Global key names that allow the item to drop. Leave empty to always allow |
 | ConditionLocation | string | | Runestone_Boars, FireHole | When entity spawned in one of the listed locations, this drop is enabled |
