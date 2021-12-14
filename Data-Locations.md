@@ -4,6 +4,7 @@
 Castle
 Fort1
 xmastree
+DevHouse1
 
 [Meadows]
 StoneCircle
@@ -130,6 +131,9 @@ ShipWreck02
 ShipWreck03
 ShipWreck04
 Runestone_Plains
+TarPit1
+TarPit2
+TarPit3
 
 [AshLands]
 Meteorite
