@@ -1,5 +1,205 @@
 ```INI
 
+## DropTable Source: Container; Biome: ; Location: DevHouse1
+[piece_chest_blackmetal]
+SetDropChance=100
+SetDropOnlyOnce=True
+SetDropMin=32
+SetDropMax=32
+
+[piece_chest_blackmetal.0]
+PrefabName=Honey
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.1]
+PrefabName=LoxPie
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.2]
+PrefabName=CookedDeerMeat
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.3]
+PrefabName=CarrotSoup
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.4]
+PrefabName=FishWraps
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.5]
+PrefabName=OnionSoup
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.6]
+PrefabName=SerpentStew
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.7]
+PrefabName=MeadFrostResist
+SetTemplateWeight=0
+SetAmountMin=10
+SetAmountMax=10
+
+[piece_chest_blackmetal.8]
+PrefabName=MeadHealthMedium
+SetTemplateWeight=0
+SetAmountMin=10
+SetAmountMax=10
+
+[piece_chest_blackmetal.9]
+PrefabName=MeadPoisonResist
+SetTemplateWeight=0
+SetAmountMin=10
+SetAmountMax=10
+
+[piece_chest_blackmetal.10]
+PrefabName=MeadStaminaMedium
+SetTemplateWeight=0
+SetAmountMin=10
+SetAmountMax=10
+
+[piece_chest_blackmetal.11]
+PrefabName=MeadTasty
+SetTemplateWeight=0
+SetAmountMin=10
+SetAmountMax=10
+
+[piece_chest_blackmetal.12]
+PrefabName=HelmetPadded
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+[piece_chest_blackmetal.13]
+PrefabName=ArmorPaddedCuirass
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+[piece_chest_blackmetal.14]
+PrefabName=ArmorPaddedGreaves
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+[piece_chest_blackmetal.15]
+PrefabName=HelmetTrollLeather
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+[piece_chest_blackmetal.16]
+PrefabName=ArmorTrollLeatherChest
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+[piece_chest_blackmetal.17]
+PrefabName=ArmorTrollLeatherLegs
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+[piece_chest_blackmetal.18]
+PrefabName=CapeTrollHide
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+[piece_chest_blackmetal.19]
+PrefabName=Wood
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.20]
+PrefabName=Wood
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.21]
+PrefabName=Flint
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.22]
+PrefabName=Wood
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.23]
+PrefabName=ElderBark
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.24]
+PrefabName=Bronze
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.25]
+PrefabName=FineWood
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.26]
+PrefabName=Iron
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.27]
+PrefabName=LeatherScraps
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.28]
+PrefabName=RoundLog
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.29]
+PrefabName=Stone
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+[piece_chest_blackmetal.30]
+PrefabName=SurtlingCore
+SetTemplateWeight=0
+SetAmountMin=20
+SetAmountMax=20
+
+[piece_chest_blackmetal.31]
+PrefabName=Coal
+SetTemplateWeight=0
+SetAmountMin=50
+SetAmountMax=50
+
+
 ## DropTable Source: Container; Biome: Meadows; Location: ShipSetting01
 [TreasureChest_meadows_buried]
 SetDropChance=100
@@ -1302,10 +1502,10 @@ SetDropMin=2
 SetDropMax=4
 
 [TreasureChest_mountains.0]
-PrefabName=Coins
+PrefabName=OnionSeeds
 SetTemplateWeight=1
-SetAmountMin=16
-SetAmountMax=41
+SetAmountMin=3
+SetAmountMax=9
 
 [TreasureChest_mountains.1]
 PrefabName=Amber
@@ -1316,8 +1516,8 @@ SetAmountMax=6
 [TreasureChest_mountains.2]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=30
-SetAmountMax=55
+SetAmountMin=46
+SetAmountMax=96
 
 [TreasureChest_mountains.3]
 PrefabName=AmberPearl
@@ -1352,10 +1552,10 @@ SetDropMin=2
 SetDropMax=4
 
 [TreasureChest_mountains.0]
-PrefabName=Coins
+PrefabName=OnionSeeds
 SetTemplateWeight=1
-SetAmountMin=16
-SetAmountMax=41
+SetAmountMin=3
+SetAmountMax=9
 
 [TreasureChest_mountains.1]
 PrefabName=Amber
@@ -1366,8 +1566,8 @@ SetAmountMax=6
 [TreasureChest_mountains.2]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=30
-SetAmountMax=55
+SetAmountMin=46
+SetAmountMax=96
 
 [TreasureChest_mountains.3]
 PrefabName=AmberPearl
@@ -1402,10 +1602,10 @@ SetDropMin=2
 SetDropMax=4
 
 [TreasureChest_mountains.0]
-PrefabName=Coins
+PrefabName=OnionSeeds
 SetTemplateWeight=1
-SetAmountMin=16
-SetAmountMax=41
+SetAmountMin=3
+SetAmountMax=9
 
 [TreasureChest_mountains.1]
 PrefabName=Amber
@@ -1416,8 +1616,8 @@ SetAmountMax=6
 [TreasureChest_mountains.2]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=30
-SetAmountMax=55
+SetAmountMin=46
+SetAmountMax=96
 
 [TreasureChest_mountains.3]
 PrefabName=AmberPearl
@@ -1466,10 +1666,10 @@ SetDropMin=2
 SetDropMax=4
 
 [TreasureChest_mountains.0]
-PrefabName=Coins
+PrefabName=OnionSeeds
 SetTemplateWeight=1
-SetAmountMin=16
-SetAmountMax=41
+SetAmountMin=3
+SetAmountMax=9
 
 [TreasureChest_mountains.1]
 PrefabName=Amber
@@ -1480,8 +1680,8 @@ SetAmountMax=6
 [TreasureChest_mountains.2]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=30
-SetAmountMax=55
+SetAmountMin=46
+SetAmountMax=96
 
 [TreasureChest_mountains.3]
 PrefabName=AmberPearl
@@ -1516,10 +1716,10 @@ SetDropMin=2
 SetDropMax=4
 
 [TreasureChest_mountains.0]
-PrefabName=Coins
+PrefabName=OnionSeeds
 SetTemplateWeight=1
-SetAmountMin=16
-SetAmountMax=41
+SetAmountMin=3
+SetAmountMax=9
 
 [TreasureChest_mountains.1]
 PrefabName=Amber
@@ -1530,8 +1730,8 @@ SetAmountMax=6
 [TreasureChest_mountains.2]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=30
-SetAmountMax=55
+SetAmountMin=46
+SetAmountMax=96
 
 [TreasureChest_mountains.3]
 PrefabName=AmberPearl
@@ -1566,10 +1766,10 @@ SetDropMin=2
 SetDropMax=4
 
 [TreasureChest_mountains.0]
-PrefabName=Coins
+PrefabName=OnionSeeds
 SetTemplateWeight=1
-SetAmountMin=16
-SetAmountMax=41
+SetAmountMin=3
+SetAmountMax=9
 
 [TreasureChest_mountains.1]
 PrefabName=Amber
@@ -1580,8 +1780,8 @@ SetAmountMax=6
 [TreasureChest_mountains.2]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=30
-SetAmountMax=55
+SetAmountMin=46
+SetAmountMax=96
 
 [TreasureChest_mountains.3]
 PrefabName=AmberPearl
@@ -2384,17 +2584,17 @@ SetDropMax=4
 [TreasureChest_plains_stone.0]
 PrefabName=Feathers
 SetTemplateWeight=1
-SetAmountMin=1
+SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.1]
-PrefabName=ArrowFlint
+PrefabName=ArrowObsidian
 SetTemplateWeight=1
 SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.2]
-PrefabName=AncientSeed
+PrefabName=SilverNecklace
 SetTemplateWeight=0.5
 SetAmountMin=1
 SetAmountMax=1
@@ -2402,14 +2602,14 @@ SetAmountMax=1
 [TreasureChest_plains_stone.3]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=5
-SetAmountMax=30
+SetAmountMin=66
+SetAmountMax=99
 
 [TreasureChest_plains_stone.4]
-PrefabName=Amber
-SetTemplateWeight=1
+PrefabName=GoblinTotem
+SetTemplateWeight=0.1
 SetAmountMin=1
-SetAmountMax=3
+SetAmountMax=1
 
 
 ## DropTable Source: Container; Biome: Plains; Location: StoneHenge2
@@ -2422,17 +2622,17 @@ SetDropMax=4
 [TreasureChest_plains_stone.0]
 PrefabName=Feathers
 SetTemplateWeight=1
-SetAmountMin=1
+SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.1]
-PrefabName=ArrowFlint
+PrefabName=ArrowObsidian
 SetTemplateWeight=1
 SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.2]
-PrefabName=AncientSeed
+PrefabName=SilverNecklace
 SetTemplateWeight=0.5
 SetAmountMin=1
 SetAmountMax=1
@@ -2440,14 +2640,14 @@ SetAmountMax=1
 [TreasureChest_plains_stone.3]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=5
-SetAmountMax=30
+SetAmountMin=66
+SetAmountMax=99
 
 [TreasureChest_plains_stone.4]
-PrefabName=Amber
-SetTemplateWeight=1
+PrefabName=GoblinTotem
+SetTemplateWeight=0.1
 SetAmountMin=1
-SetAmountMax=3
+SetAmountMax=1
 
 
 ## DropTable Source: Container; Biome: Plains; Location: StoneHenge3
@@ -2460,17 +2660,17 @@ SetDropMax=4
 [TreasureChest_plains_stone.0]
 PrefabName=Feathers
 SetTemplateWeight=1
-SetAmountMin=1
+SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.1]
-PrefabName=ArrowFlint
+PrefabName=ArrowObsidian
 SetTemplateWeight=1
 SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.2]
-PrefabName=AncientSeed
+PrefabName=SilverNecklace
 SetTemplateWeight=0.5
 SetAmountMin=1
 SetAmountMax=1
@@ -2478,14 +2678,14 @@ SetAmountMax=1
 [TreasureChest_plains_stone.3]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=5
-SetAmountMax=30
+SetAmountMin=66
+SetAmountMax=99
 
 [TreasureChest_plains_stone.4]
-PrefabName=Amber
-SetTemplateWeight=1
+PrefabName=GoblinTotem
+SetTemplateWeight=0.1
 SetAmountMin=1
-SetAmountMax=3
+SetAmountMax=1
 
 
 ## DropTable Source: Container; Biome: Plains; Location: StoneHouse1_heath
@@ -2706,6 +2906,48 @@ SetAmountMin=1
 SetAmountMax=1
 
 
+## DropTable Source: DropOnDestroyed; Biome: Plains; Location: TarPit1
+[lox_ribs]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=5
+SetDropMax=8
+
+[lox_ribs.0]
+PrefabName=BoneFragments
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
+## DropTable Source: DropOnDestroyed; Biome: Plains; Location: TarPit2
+[lox_ribs]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=5
+SetDropMax=8
+
+[lox_ribs.0]
+PrefabName=BoneFragments
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
+## DropTable Source: DropOnDestroyed; Biome: Plains; Location: TarPit3
+[lox_ribs]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=5
+SetDropMax=8
+
+[lox_ribs.0]
+PrefabName=BoneFragments
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
 ## DropTable Source: MineRock; Biome: AshLands; Location: Meteorite
 [MineRock_Meteorite]
 SetDropChance=100
@@ -2884,6 +3126,4 @@ PrefabName=FineWood
 SetTemplateWeight=1
 SetAmountMin=1
 SetAmountMax=1
-
-
 ```
