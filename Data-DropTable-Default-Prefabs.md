@@ -208,58 +208,106 @@ SetAmountMax=1
 
 ## DropTable Source: TreeBase; 
 [Birch1]
-SetDropChance=30
+SetDropChance=50
 SetDropOnlyOnce=False
-SetDropMin=1
-SetDropMax=1
+SetDropMin=2
+SetDropMax=2
 
 [Birch1.0]
 PrefabName=Resin
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch1.1]
+PrefabName=Feathers
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch1.2]
+PrefabName=BirchSeeds
 SetTemplateWeight=1
 SetAmountMin=1
-SetAmountMax=1
+SetAmountMax=2
 
 
 ## DropTable Source: TreeBase; 
 [Birch1_aut]
-SetDropChance=30
+SetDropChance=50
 SetDropOnlyOnce=False
 SetDropMin=1
-SetDropMax=1
+SetDropMax=2
 
 [Birch1_aut.0]
 PrefabName=Resin
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch1_aut.1]
+PrefabName=Feathers
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch1_aut.2]
+PrefabName=BirchSeeds
 SetTemplateWeight=1
 SetAmountMin=1
-SetAmountMax=1
+SetAmountMax=2
 
 
 ## DropTable Source: TreeBase; 
 [Birch2]
-SetDropChance=30
+SetDropChance=50
 SetDropOnlyOnce=False
 SetDropMin=1
-SetDropMax=1
+SetDropMax=2
 
 [Birch2.0]
 PrefabName=Resin
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch2.1]
+PrefabName=Feathers
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch2.2]
+PrefabName=BirchSeeds
 SetTemplateWeight=1
 SetAmountMin=1
-SetAmountMax=1
+SetAmountMax=2
 
 
 ## DropTable Source: TreeBase; 
 [Birch2_aut]
-SetDropChance=30
+SetDropChance=50
 SetDropOnlyOnce=False
 SetDropMin=1
-SetDropMax=1
+SetDropMax=2
 
 [Birch2_aut.0]
 PrefabName=Resin
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch2_aut.1]
+PrefabName=Feathers
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[Birch2_aut.2]
+PrefabName=BirchSeeds
 SetTemplateWeight=1
 SetAmountMin=1
-SetAmountMax=1
+SetAmountMax=2
 
 
 ## DropTable Source: DropOnDestroyed; 
@@ -773,6 +821,14 @@ SetDropMax=4
 
 
 ## DropTable Source: Container; 
+[container]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=4
+
+
+## DropTable Source: Container; 
 [piece_chest]
 SetDropChance=100
 SetDropOnlyOnce=False
@@ -870,6 +926,20 @@ PrefabName=Guck
 SetTemplateWeight=0.5
 SetAmountMin=3
 SetAmountMax=3
+
+
+## DropTable Source: DropOnDestroyed; 
+[lox_ribs]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=5
+SetDropMax=8
+
+[lox_ribs.0]
+PrefabName=BoneFragments
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
 
 
 ## DropTable Source: DropOnDestroyed; 
@@ -1112,10 +1182,28 @@ SetAmountMax=1
 
 ## DropTable Source: TreeBase; 
 [Oak1]
-SetDropChance=100
+SetDropChance=50
 SetDropOnlyOnce=False
-SetDropMin=1
-SetDropMax=1
+SetDropMin=2
+SetDropMax=3
+
+[Oak1.0]
+PrefabName=Resin
+SetTemplateWeight=1
+SetAmountMin=2
+SetAmountMax=4
+
+[Oak1.1]
+PrefabName=Acorn
+SetTemplateWeight=1
+SetAmountMin=2
+SetAmountMax=3
+
+[Oak1.2]
+PrefabName=Feathers
+SetTemplateWeight=0.5
+SetAmountMin=2
+SetAmountMax=3
 
 
 ## DropTable Source: DropOnDestroyed; 
@@ -1190,6 +1278,14 @@ SetAmountMax=2
 
 ## DropTable Source: Container; 
 [piece_chest]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=4
+
+
+## DropTable Source: Container; 
+[piece_chest_blackmetal]
 SetDropChance=100
 SetDropOnlyOnce=False
 SetDropMin=1
@@ -1976,6 +2072,20 @@ SetAmountMin=1
 SetAmountMax=1
 
 
+## DropTable Source: MineRock5; 
+[tarlump1_frac]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=4
+SetDropMax=8
+
+[tarlump1_frac.0]
+PrefabName=Stone
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
+
+
 ## DropTable Source: Container; 
 [piece_chest]
 SetDropChance=100
@@ -2214,10 +2324,10 @@ SetDropMin=2
 SetDropMax=4
 
 [TreasureChest_mountains.0]
-PrefabName=Coins
+PrefabName=OnionSeeds
 SetTemplateWeight=1
-SetAmountMin=16
-SetAmountMax=41
+SetAmountMin=3
+SetAmountMax=9
 
 [TreasureChest_mountains.1]
 PrefabName=Amber
@@ -2228,8 +2338,8 @@ SetAmountMax=6
 [TreasureChest_mountains.2]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=30
-SetAmountMax=55
+SetAmountMin=46
+SetAmountMax=96
 
 [TreasureChest_mountains.3]
 PrefabName=AmberPearl
@@ -2266,17 +2376,17 @@ SetDropMax=4
 [TreasureChest_plains_stone.0]
 PrefabName=Feathers
 SetTemplateWeight=1
-SetAmountMin=1
+SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.1]
-PrefabName=ArrowFlint
+PrefabName=ArrowObsidian
 SetTemplateWeight=1
 SetAmountMin=5
 SetAmountMax=10
 
 [TreasureChest_plains_stone.2]
-PrefabName=AncientSeed
+PrefabName=SilverNecklace
 SetTemplateWeight=0.5
 SetAmountMin=1
 SetAmountMax=1
@@ -2284,14 +2394,14 @@ SetAmountMax=1
 [TreasureChest_plains_stone.3]
 PrefabName=Coins
 SetTemplateWeight=1
-SetAmountMin=5
-SetAmountMax=30
+SetAmountMin=66
+SetAmountMax=99
 
 [TreasureChest_plains_stone.4]
-PrefabName=Amber
-SetTemplateWeight=1
+PrefabName=GoblinTotem
+SetTemplateWeight=0.1
 SetAmountMin=1
-SetAmountMax=3
+SetAmountMax=1
 
 
 ## DropTable Source: Container; 
@@ -2494,6 +2604,4 @@ PrefabName=Stone
 SetTemplateWeight=1
 SetAmountMin=1
 SetAmountMax=1
-
-
 ```
