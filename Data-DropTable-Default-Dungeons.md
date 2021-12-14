@@ -1412,52 +1412,6 @@ SetAmountMin=1
 SetAmountMax=2
 
 
-## DropTable Source: Container; Biome: Mountain; Location: MountainCave01; Room Theme: Cave; Room: cave_entrance
-[TreasureChest_blackforest]
-SetDropChance=100
-SetDropOnlyOnce=True
-SetDropMin=2
-SetDropMax=3
-
-[TreasureChest_blackforest.0]
-PrefabName=Feathers
-SetTemplateWeight=1
-SetAmountMin=2
-SetAmountMax=4
-
-[TreasureChest_blackforest.1]
-PrefabName=ArrowFlint
-SetTemplateWeight=1
-SetAmountMin=5
-SetAmountMax=10
-
-[TreasureChest_blackforest.2]
-PrefabName=Coins
-SetTemplateWeight=1
-SetAmountMin=5
-SetAmountMax=30
-
-[TreasureChest_blackforest.3]
-PrefabName=Amber
-SetTemplateWeight=1
-SetAmountMin=1
-SetAmountMax=2
-
-
-## DropTable Source: DropOnDestroyed; Biome: Mountain; Location: MountainCave01; Room Theme: Cave; Room: cave_entrance
-[root08]
-SetDropChance=100
-SetDropOnlyOnce=False
-SetDropMin=1
-SetDropMax=1
-
-[root08.0]
-PrefabName=Wood
-SetTemplateWeight=1
-SetAmountMin=1
-SetAmountMax=2
-
-
 ## DropTable Source: DropOnDestroyed; Biome: BlackForest; Location: Crypt2; Room Theme: ForestCrypt; Room: forestcrypt_entrance
 [root08]
 SetDropChance=100
@@ -3106,6 +3060,4 @@ PrefabName=DeerHide
 SetTemplateWeight=1
 SetAmountMin=1
 SetAmountMax=1
-
-
 ```
