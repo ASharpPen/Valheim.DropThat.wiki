@@ -1,9 +1,15 @@
 ```INI
+[Abomination.0]
+ConditionHasItem=Abomination_attack1, Abomination_attack2, Abomination_attack3
+
 [Blob.0]
 ConditionHasItem=blob_attack_aoe
 
 [BlobElite.0]
 ConditionHasItem=blobelite_attack_aoe
+
+[BlobTar.0]
+ConditionHasItem=blobtar_attack
 
 [Boar.0]
 ConditionHasItem=boar_base_attack
@@ -77,6 +83,9 @@ ConditionHasItem=Leech_BiteAttack
 [Lox.0]
 ConditionHasItem=lox_bite, lox_stomp
 
+[Lox_Calf.0]
+ConditionHasItem=
+
 [Neck.0]
 ConditionHasItem=Neck_BiteAttack
 
@@ -109,6 +118,4 @@ ConditionHasItem=Wolf_Attack1, Wolf_Attack2, Wolf_Attack3
 
 [Wraith.0]
 ConditionHasItem=wraith_melee
-
-
 ```
