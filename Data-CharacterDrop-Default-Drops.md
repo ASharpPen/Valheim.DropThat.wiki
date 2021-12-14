@@ -1,4 +1,31 @@
 ```INI
+[Abomination.0]
+PrefabName=TrophyAbomination
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=1
+SetChanceToDrop=50
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
+
+[Abomination.1]
+PrefabName=Root
+EnableConfig=True
+SetAmountMin=5
+SetAmountMax=5
+SetChanceToDrop=100
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
+
+[Abomination.2]
+PrefabName=Guck
+EnableConfig=True
+SetAmountMin=3
+SetAmountMax=5
+SetChanceToDrop=100
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
+
 [Blob.0]
 PrefabName=TrophyBlob
 EnableConfig=True
@@ -53,12 +80,30 @@ SetChanceToDrop=100
 SetDropOnePerPlayer=False
 SetScaleByLevel=True
 
+[BlobTar.0]
+PrefabName=TrophyGrowth
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=1
+SetChanceToDrop=10
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
+
+[BlobTar.1]
+PrefabName=Tar
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=1
+SetChanceToDrop=100
+SetDropOnePerPlayer=False
+SetScaleByLevel=True
+
 [Boar.0]
 PrefabName=RawMeat
 EnableConfig=True
 SetAmountMin=1
 SetAmountMax=1
-SetChanceToDrop=50
+SetChanceToDrop=100
 SetDropOnePerPlayer=False
 SetScaleByLevel=True
 
@@ -117,7 +162,7 @@ SetDropOnePerPlayer=False
 SetScaleByLevel=False
 
 [Deer.0]
-PrefabName=RawMeat
+PrefabName=DeerMeat
 EnableConfig=True
 SetAmountMin=2
 SetAmountMax=2
@@ -396,6 +441,15 @@ SetDropOnePerPlayer=False
 SetScaleByLevel=True
 
 [GoblinShaman.2]
+PrefabName=Pukeberries
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=2
+SetChanceToDrop=100
+SetDropOnePerPlayer=False
+SetScaleByLevel=True
+
+[GoblinShaman.3]
 PrefabName=TrophyGoblinShaman
 EnableConfig=True
 SetAmountMin=1
@@ -539,6 +593,15 @@ SetChanceToDrop=10
 SetDropOnePerPlayer=False
 SetScaleByLevel=False
 
+[Greydwarf_Shaman.4]
+PrefabName=Pukeberries
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=2
+SetChanceToDrop=100
+SetDropOnePerPlayer=False
+SetScaleByLevel=True
+
 [Greyling.0]
 PrefabName=Resin
 EnableConfig=True
@@ -628,6 +691,15 @@ SetAmountMax=3
 SetChanceToDrop=100
 SetDropOnePerPlayer=False
 SetScaleByLevel=True
+
+[Lox_Calf.0]
+PrefabName=LoxMeat
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=1
+SetChanceToDrop=100
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
 
 [Neck.0]
 PrefabName=NeckTail
@@ -749,8 +821,8 @@ SetScaleByLevel=True
 [StoneGolem.2]
 PrefabName=Crystal
 EnableConfig=True
-SetAmountMin=3
-SetAmountMax=6
+SetAmountMin=8
+SetAmountMax=12
 SetChanceToDrop=100
 SetDropOnePerPlayer=False
 SetScaleByLevel=True
@@ -837,11 +909,11 @@ SetDropOnePerPlayer=False
 SetScaleByLevel=False
 
 [Wolf.1]
-PrefabName=RawMeat
+PrefabName=WolfMeat
 EnableConfig=True
 SetAmountMin=1
 SetAmountMax=1
-SetChanceToDrop=40
+SetChanceToDrop=100
 SetDropOnePerPlayer=False
 SetScaleByLevel=True
 
