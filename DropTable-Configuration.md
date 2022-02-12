@@ -93,6 +93,8 @@ UniqueIDs = HeimdallLegs
 | ConditionLocation | string | | Runestone_Boars, FireHole | When entity spawned in one of the listed locations, this drop is enabled |
 | ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center of map, for drop to be enabled |
 | ConditionDistanceToCenterMax | float | 0 | 3000 | Maximum distance to center of map, within which drop is enabled. 0 means limitless |
+| SetQualityLevel | float | -1 | 10 | Sets the quality level of the item. If 0 or less, uses default quality level of drop |
+| SetDurability | float | -1 | 550 | Sets the durability of the item. Does not change max durability. If less than 0, uses default |
 
 ## Supplemental Files
 
