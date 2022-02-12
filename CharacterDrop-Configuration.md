@@ -84,6 +84,7 @@ ConditionBiomes = Blackforest, Meadows
 | SetDropOnePerPlayer | bool | false | true | If set, will drop one of this prefab per player. Ignoring other factors such as SetAmountMin / SetAmountMax |
 | SetScaleByLevel | bool | true | false | Toggles dropped amount being scaled by level of mob. Be aware, this scales up very quickly and may cause issues when dropping many items. |
 | SetQualityLevel | int | -1 | 5 | Sets the quality level of the item. If 0 or less, uses default quality level of drop |
+| SetDurability | float | -1 | 550 | Sets the durability of the item. Does not change max durability. If less than 0, uses default |
 | SetAmountLimit | int | -1 | 100 | Sets an absolute limit to the number of drops. This will stop multipliers from generating more than the amount set in this condition. Ignored if 0 or less |
 | SetAutoStack | bool | false | true | If true, will attempt to stack items before dropping them. This means the item generation will only be run once per stack |
 | ConditionMinLevel | int | -1 | 1 | Minimum level of mob for which prefab drops |
