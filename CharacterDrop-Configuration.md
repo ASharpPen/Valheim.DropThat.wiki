@@ -108,6 +108,7 @@ ConditionBiomes = Blackforest, Meadows
 | ConditionKilledByEntityType | string | | Player, Creature, Other | Array of entity types that if causing the last hit, will enable this drop. If empty, this condition is ignored |
 | ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center of map, for drop to be enabled |
 | ConditionDistanceToCenterMax | float | 0 | 3000 | Maximum distance to center of map, within which drop is enabled. 0 means limitless |
+| ConditionHitByEntityTypeRecently | string | | Player, Creature, Other | Array of entity types. If any of the listed types have hit the creature recently (default 60 seconds), drop is enabled. If empty, this condition is ignored |
 
 ## Supplemental Files
 
