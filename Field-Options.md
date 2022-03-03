@@ -10,6 +10,17 @@
 - Ocean
 - Mistlands
 
+## Global Keys
+
+- defeated_eikthyr
+- defeated_gdking
+- defeated_bonemass
+- defeated_dragon
+- defeated_goblinking
+- KilledTroll
+- killed_surtling
+- KilledBat
+
 ## Environments 
 
 - Clear
