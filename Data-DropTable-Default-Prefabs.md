@@ -396,12 +396,88 @@ SetDropMin=1
 SetDropMax=4
 
 
+## DropTable Source: DropOnDestroyed; 
+[CastleKit_brazier]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=2
+
+[CastleKit_brazier.0]
+PrefabName=Bronze
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=1
+
+[CastleKit_brazier.1]
+PrefabName=Coal
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=2
+
+[CastleKit_brazier.2]
+PrefabName=Coal
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
+## DropTable Source: TreeLog; 
+[caverock_ice_stalagtite_falling]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=10
+SetDropMax=10
+
+
 ## DropTable Source: Container; 
 [Chest]
 SetDropChance=100
 SetDropOnlyOnce=False
 SetDropMin=1
 SetDropMax=1
+
+
+## DropTable Source: DropOnDestroyed; 
+[cloth_hanging_door]
+SetDropChance=20
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=1
+
+[cloth_hanging_door.0]
+PrefabName=JuteRed
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
+## DropTable Source: DropOnDestroyed; 
+[cloth_hanging_door_double]
+SetDropChance=20
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=2
+
+[cloth_hanging_door_double.0]
+PrefabName=JuteRed
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
+## DropTable Source: DropOnDestroyed; 
+[cloth_hanging_long]
+SetDropChance=50
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=2
+
+[cloth_hanging_long.0]
+PrefabName=JuteRed
+SetTemplateWeight=0
+SetAmountMin=1
+SetAmountMax=1
 
 
 ## DropTable Source: DropOnDestroyed; 
@@ -444,6 +520,20 @@ PrefabName=AncientSeed
 SetTemplateWeight=0
 SetAmountMin=1
 SetAmountMax=1
+
+
+## DropTable Source: DropOnDestroyed; 
+[fenrirhide_hanging]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=1
+
+[fenrirhide_hanging.0]
+PrefabName=WolfHairBundle
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=2
 
 
 ## DropTable Source: TreeBase; 
@@ -770,6 +860,20 @@ SetAmountMin=1
 SetAmountMax=1
 
 
+## DropTable Source: DropOnDestroyed; 
+[hanging_hairstrands]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=1
+
+[hanging_hairstrands.0]
+PrefabName=WolfHairBundle
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
 ## DropTable Source: MineRock5; 
 [HeathRockPillar_frac]
 SetDropChance=100
@@ -810,6 +914,14 @@ PrefabName=Wood
 SetTemplateWeight=1
 SetAmountMin=1
 SetAmountMax=1
+
+
+## DropTable Source: MineRock5; 
+[Ice_floor_fractured]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=2
+SetDropMax=4
 
 
 ## DropTable Source: MineRock5; 
@@ -1086,6 +1198,86 @@ SetAmountMin=1
 SetAmountMax=1
 
 
+## DropTable Source: DropOnDestroyed; 
+[MountainKit_brazier]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=2
+
+[MountainKit_brazier.0]
+PrefabName=Bronze
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=1
+
+[MountainKit_brazier.1]
+PrefabName=Coal
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=2
+
+[MountainKit_brazier.2]
+PrefabName=Coal
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
+## DropTable Source: DropOnDestroyed; 
+[mountainkit_chair]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=1
+
+[mountainkit_chair.0]
+PrefabName=FineWood
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+
+## DropTable Source: DropOnDestroyed; 
+[mountainkit_table]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=1
+
+[mountainkit_table.0]
+PrefabName=FineWood
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=3
+
+
+## DropTable Source: DropOnDestroyed; 
+[MountainKit_wood_gate]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=2
+
+[MountainKit_wood_gate.0]
+PrefabName=Wood
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=1
+
+[MountainKit_wood_gate.1]
+PrefabName=Wood
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=1
+
+[MountainKit_wood_gate.2]
+PrefabName=Iron
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=1
+
+
 ## DropTable Source: MineRock5; 
 [mudpile_frac]
 SetDropChance=30
@@ -1274,6 +1466,34 @@ PrefabName=Flax
 SetTemplateWeight=1
 SetAmountMin=2
 SetAmountMax=2
+
+
+## DropTable Source: DropOnDestroyed; 
+[Pickable_MountainCaveCrystal]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=1
+
+[Pickable_MountainCaveCrystal.0]
+PrefabName=Crystal
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=3
+
+
+## DropTable Source: DropOnDestroyed; 
+[Pickable_MountainCaveObsidian]
+SetDropChance=100
+SetDropOnlyOnce=False
+SetDropMin=1
+SetDropMax=1
+
+[Pickable_MountainCaveObsidian.0]
+PrefabName=Obsidian
+SetTemplateWeight=1
+SetAmountMin=2
+SetAmountMax=3
 
 
 ## DropTable Source: Container; 
@@ -2317,6 +2537,50 @@ SetAmountMax=1
 
 
 ## DropTable Source: Container; 
+[TreasureChest_mountaincave]
+SetDropChance=100
+SetDropOnlyOnce=True
+SetDropMin=2
+SetDropMax=5
+
+[TreasureChest_mountaincave.0]
+PrefabName=Obsidian
+SetTemplateWeight=0.5
+SetAmountMin=3
+SetAmountMax=9
+
+[TreasureChest_mountaincave.1]
+PrefabName=SilverNecklace
+SetTemplateWeight=0.1
+SetAmountMin=1
+SetAmountMax=1
+
+[TreasureChest_mountaincave.2]
+PrefabName=Ruby
+SetTemplateWeight=0.5
+SetAmountMin=1
+SetAmountMax=2
+
+[TreasureChest_mountaincave.3]
+PrefabName=Coins
+SetTemplateWeight=1
+SetAmountMin=15
+SetAmountMax=35
+
+[TreasureChest_mountaincave.4]
+PrefabName=Coins
+SetTemplateWeight=1
+SetAmountMin=15
+SetAmountMax=35
+
+[TreasureChest_mountaincave.5]
+PrefabName=Obsidian
+SetTemplateWeight=1
+SetAmountMin=1
+SetAmountMax=5
+
+
+## DropTable Source: Container; 
 [TreasureChest_mountains]
 SetDropChance=100
 SetDropOnlyOnce=True
@@ -2604,4 +2868,6 @@ PrefabName=Stone
 SetTemplateWeight=1
 SetAmountMin=1
 SetAmountMax=1
+
+
 ```
