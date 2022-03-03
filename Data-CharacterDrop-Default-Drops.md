@@ -26,6 +26,15 @@ SetChanceToDrop=100
 SetDropOnePerPlayer=False
 SetScaleByLevel=False
 
+[Bat.0]
+PrefabName=LeatherScraps
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=1
+SetChanceToDrop=50
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
+
 [Blob.0]
 PrefabName=TrophyBlob
 EnableConfig=True
@@ -295,6 +304,24 @@ SetAmountMax=1
 SetChanceToDrop=10
 SetDropOnePerPlayer=False
 SetScaleByLevel=False
+
+[Fenring_Cultist.0]
+PrefabName=JuteRed
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=3
+SetChanceToDrop=100
+SetDropOnePerPlayer=False
+SetScaleByLevel=True
+
+[Fenring_Cultist.1]
+PrefabName=TrophyCultist
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=1
+SetChanceToDrop=10
+SetDropOnePerPlayer=False
+SetScaleByLevel=True
 
 [gd_king.0]
 PrefabName=TrophyTheElder
@@ -898,6 +925,24 @@ SetAmountMax=5
 SetChanceToDrop=100
 SetDropOnePerPlayer=False
 SetScaleByLevel=True
+
+[Ulv.0]
+PrefabName=WolfFang
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=2
+SetChanceToDrop=50
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
+
+[Ulv.1]
+PrefabName=TrophyUlv
+EnableConfig=True
+SetAmountMin=1
+SetAmountMax=1
+SetChanceToDrop=10
+SetDropOnePerPlayer=False
+SetScaleByLevel=False
 
 [Wolf.0]
 PrefabName=TrophyWolf
