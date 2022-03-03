@@ -5,6 +5,7 @@ Castle
 Fort1
 xmastree
 DevHouse1
+DevSoundTest
 
 [Meadows]
 StoneCircle
@@ -72,6 +73,7 @@ DrakeLorestone
 MountainWell1
 MountainCave01
 Runestone_Mountains
+MountainCave02
 
 [BlackForest]
 Greydwarf_camp1
