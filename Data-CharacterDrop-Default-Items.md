@@ -2,6 +2,9 @@
 [Abomination.0]
 ConditionHasItem=Abomination_attack1, Abomination_attack2, Abomination_attack3
 
+[Bat.0]
+ConditionHasItem=bat_melee
+
 [Blob.0]
 ConditionHasItem=blob_attack_aoe
 
@@ -40,6 +43,9 @@ ConditionHasItem=Eikthyr_antler, Eikthyr_charge, Eikthyr_stomp
 
 [Fenring.0]
 ConditionHasItem=Fenring_taunt, Fenring_attack_claw, Fenring_attack_jump
+
+[Fenring_Cultist.0]
+ConditionHasItem=Fenring_attack_fireclaw_double, Fenring_attack_fireclaw, Fenring_attack_flames
 
 [gd_king.0]
 ConditionHasItem=gd_king_rootspawn, gd_king_scream, gd_king_shoot, gd_king_stomp
@@ -112,6 +118,9 @@ ConditionHasItem=
 
 [Troll.0]
 ConditionHasItem=troll_punch, troll_groundslam, troll_throw, troll_log_swing_v, troll_log_swing_h
+
+[Ulv.0]
+ConditionHasItem=Ulv_attack1_bite, Ulv_attack2_slash
 
 [Wolf.0]
 ConditionHasItem=Wolf_Attack1, Wolf_Attack2, Wolf_Attack3
