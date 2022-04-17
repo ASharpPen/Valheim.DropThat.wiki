@@ -20,12 +20,12 @@ Templates are configured by creating sections as follows:
 # General drop table template settings here
 # ... 
 
-[<EntityName>.<DropIndex>]
+[<EntityName>.<ID>]
 # Individual drop settings here
 # ...
 ```
 
-`EntityName` is the name of the entity to modify, and the `DropIndex` is a value from 0 and up, which indicates where to place the drop in the loot table. If an index matches an existing one, it will override that entry. This is how existing drops can be replaced on an individual level.
+`EntityName` is the name of the entity to modify, and the `ID` is a value from 0 and up, which indicates where to place the drop in the loot table. If an index matches an existing one, it will override that entry. This is how existing drops can be replaced on an individual level.
 
 Eg. If you only want to modify the resin drop when modifying a beech, you don't need to specify all of the drops, but just add a section `[Beech1.1]`
 
@@ -110,18 +110,18 @@ When the same set of configurations are needed again and again, named lists can 
 
 You can have as many of these files as you want.
 
-Named lists are loaded based on file name pattern `drop_that.character_drop_list.*.cfg` 
+Named lists are loaded based on file name pattern `drop_that.drop_table_list.*.cfg` 
 Eg. `drop_that.drop_table_list.my_amazing_lists.cfg`
 
-The format used in the lists is `[<YourListName>.<DropIndex>]`, with the same drop settings as for `drop_that.drop_table.cfg`.
+The format used in the lists is `[<YourListName>.<ID>]`, with the same drop settings as for `drop_that.drop_table.cfg`.
 
 Eg. 
 ```INI
 [MyMeatsplosionList.0]
-PrefaName = RawMeat
+PrefabName = RawMeat
 SetAmountMin = 100
 SetAmountMax = 500
 
 [MyMeatsplosionList.1]
-PrefaName = RawMeat
+PrefabName = RawMeat
 ```
