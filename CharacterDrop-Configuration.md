@@ -9,14 +9,14 @@ Templates are configured by creating sections as follows:
 # General template settings here
 # ...
 
-[<PrefabName>.<DropIndex>]
+[<PrefabName>.<ID>]
 # Individual drop settings here
 # ...
 ```
 
-`PrefabName` is the name of the creature to modify, and the `DropIndex` is a value from 0 and up, which indicates where to place the drop in the loot table. If an index matches an existing one, it will override. This is how existing drops can be replaced on an individual level. Eg., if you only want to modify the meat drop of a boar, you just need a section `[Boar.0]`.
+`PrefabName` is the name of the creature to modify, and the `ID` is a value from 0 and up, which indicates where to place the drop in the loot table. If an ID matches an existing one, it will override. This is how existing drops can be replaced on an individual level. Eg., if you only want to modify the meat drop of a boar, you just need a section `[Boar.0]`.
 
-Multiple drops for a mob can be modified by repeating the `[<PrefabName>.<DropIndex>]`, using the same name and a different index.
+Multiple drops for a mob can be modified by repeating the `[<PrefabName>.<ID>]`, using the same name and a different ID.
 
 Any settings not specified will automatically use the defaults listed in the tables below. This also means they do not need to be specified in the file unless they are different from the default.
 
@@ -127,15 +127,15 @@ You can have as many of these files as you want.
 Named lists are loaded based on file name pattern `drop_that.character_drop_list.*.cfg` 
 Eg. `drop_that.character_drop_list.my_amazing_lists.cfg`
 
-The format used in the lists is `[<YourListName>.<DropIndex>]`, with the same drop settings as for `drop_that.character_drop.cfg`.
+The format used in the lists is `[<YourListName>.<ID>]`, with the same drop settings as for `drop_that.character_drop.cfg`.
 
 Eg. 
 ```INI
 [MyMeatsplosionList.0]
-PrefaName = RawMeat
+PrefabName = RawMeat
 SetAmountMin = 100
 SetAmountMax = 500
 
 [MyMeatsplosionList.1]
-PrefaName = RawMeat
+PrefabName = RawMeat
 ```
