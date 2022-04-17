@@ -10,7 +10,7 @@
 	- [Create list](CharacterDrop-Named-Lists#Creating-List)
 	- [Use list](CharacterDrop-Named-Lists#Using-List)
 	- [Override list](CharacterDrop-Named-Lists#Overriding-List-Entries)
-- [DropTable- Named Lists](DropTable-Named-Lists)
+- [DropTable - Named Lists](DropTable-Named-Lists)
 	- [Prepare File](DropTable-Named-Lists#Prepare-File)
 	- [Create list](DropTable-Named-Lists#Creating-List)
 	- [Use list](DropTable-Named-Lists#Using-List)
