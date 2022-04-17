@@ -1,5 +1,32 @@
 
 # Changelog
+- v2.3.3:
+	- Fixed DropTable Epic Loot modifier. Items should now properly be able to roll with non-unique rarity.
+	- Fixed detection of Spawn That installation.
+	- Fixed potential transpiler conflict.
+- v2.3.2:
+	- Null checks null checks null checks. 
+	- Fixed issue with debug file creation breaking during startup, due to unexpected empty objects.
+	- Fixed dumb mistake in 2.3.1 fix.
+- v2.3.1:
+	- Additional error handling and checks for empty objects.
+- v2.3.0:
+	- Added condition ConditionHitByEntityTypeRecently to CharacterDrop, to help with issue of ConditionKilledByEntityType handling status effect deaths as "Other".
+- v2.2.0:
+	- Added modifier SetDurability to CharacterDrop and DropTable.
+- v2.1.5:
+	- Fixed bug with DropTable configured loot dropping at (0,0).
+- v2.1.4:
+	- Added RRR compatibility for ConditionHasItem. Previously did not take into account RRR renaming items with a custom pattern.
+	- Added additional error handling.
+	- Reduced debug logs on config load.
+- v2.1.3:
+	- Fixed potential null-reference errors during DropTable condition checks.  
+- v2.1.2:
+	- Fixed CharacterDrop named lists not applying modifiers correctly for ragdolled creatures. Eg., EpicLoot settings skipped.
+	- Fixed rarity rolling for EpicLoot not skipping rarities with weight 0.
+- v2.1.1:
+	- Fixed CharacterDrop configuration "ClearAllExistingWhenModified=true" not properly clearing modified tables.
 - v2.1.0:
 	- Added cllc conditions ConditionWorldLevelMin/Max.
 	- Fixed DropTable SetAmountMin/Max not being used for some entities.
