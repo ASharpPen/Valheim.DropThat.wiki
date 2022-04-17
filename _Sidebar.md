@@ -4,6 +4,18 @@
 - [Client / Server](Home#client--server)
 - [FAQ](Home#faq)
 
+### Tutorials
+- [CharacterDrop - Named Lists](CharacterDrop-Named-Lists)
+	- [Prepare File](CharacterDrop-Named-Lists#Prepare-File)
+	- [Create list](CharacterDrop-Named-Lists#Creating-List)
+	- [Use list](CharacterDrop-Named-Lists#Using-List)
+	- [Override list](CharacterDrop-Named-Lists#Overriding-List-Entries)
+- [DropTable- Named Lists](DropTable-Named-Lists)
+	- [Prepare File](DropTable-Named-Lists#Prepare-File)
+	- [Create list](DropTable-Named-Lists#Creating-List)
+	- [Use list](DropTable-Named-Lists#Using-List)
+	- [Override list](DropTable-Named-Lists#Overriding-List-Entries)
+
 ### [Patch Notes](Patch-Notes)
 - [v2.0.0](Patch-Notes-v2.0.0)
 
