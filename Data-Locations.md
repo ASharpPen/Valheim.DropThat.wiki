@@ -6,6 +6,12 @@ Fort1
 xmastree
 DevHouse1
 DevSoundTest
+DevHouse2
+DevHouse3
+DevWall1
+DevFloor1
+DevGround1
+DevGround2
 
 [Meadows]
 StoneCircle
@@ -145,5 +151,34 @@ ShipWreck01
 ShipWreck02
 ShipWreck03
 ShipWreck04
+
+[Mistlands]
+Mistlands_GuardTower1_new
+Mistlands_GuardTower1_ruined_new
+Mistlands_GuardTower1_ruined_new2
+Mistlands_GuardTower2_new
+Mistlands_GuardTower3_new
+Mistlands_GuardTower3_ruined_new
+Mistlands_Lighthouse1_new
+Mistlands_Excavation1
+Mistlands_Excavation2
+Mistlands_Excavation3
+Mistlands_Harbour1
+Mistlands_Viaduct1
+Mistlands_Viaduct2
+Mistlands_RockSpire1
+Mistlands_Giant1
+Mistlands_Giant2
+Mistlands_DvergrTownEntrance1
+Mistlands_DvergrTownEntrance2
+Mistlands_DvergrBossEntrance1
+Mistlands_RoadPost1
+Mistlands_StatueGroup1
+Mistlands_Statue1
+Mistlands_Statue2
+Mistlands_Swords1
+Mistlands_Swords2
+Mistlands_Swords3
+Runestone_Mistlands
 
 ```
