@@ -17,6 +17,7 @@
 - defeated_bonemass
 - defeated_dragon
 - defeated_goblinking
+- defeated_queen
 - KilledTroll
 - killed_surtling
 - KilledBat
@@ -55,15 +56,17 @@
 
 ## Factions 
 
-- Players
-- AnimalsVeg
-- ForestMonsters
-- Undead
-- Demon
-- MountainMonsters
-- SeaMonsters
-- PlainsMonsters
-- Boss
+* Players
+* AnimalsVeg
+* ForestMonsters
+* Undead
+* Demon
+* MountainMonsters
+* SeaMonsters
+* PlainsMonsters
+* Boss
+* MistlandsMonsters
+* Dverger
 
 ## Damage Types
 
@@ -90,15 +93,18 @@
 - Blocking
 - Axes
 - Bows
-- FireMagic
-- FrostMagic
+- ElementalMagic
+- BloodMagic
 - Unarmed
 - Pickaxes
 - WoodCutting
+- Crossbows
 - Jump
 - Sneak
 - Run
 - Swim
+- Fishing
+- Ride
 	
 ## Status Effects 
 
