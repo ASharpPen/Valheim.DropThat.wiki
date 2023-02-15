@@ -20,6 +20,9 @@ ConditionHasItem=boar_base_attack
 [Bonemass.0]
 ConditionHasItem=bonemass_attack_aoe, bonemass_attack_punch, bonemass_attack_throw
 
+[Chicken.0]
+ConditionHasItem=
+
 [Deathsquito.0]
 ConditionHasItem=Deathsquito_sting
 
@@ -38,6 +41,24 @@ ConditionHasItem=draugr_sword
 [Draugr_Ranged.0]
 ConditionHasItem=draugr_bow
 
+[Dverger.0]
+ConditionHasItem=DvergerArbalest, DvergerArbalest_shoot, Dverger_melee, DvergerSuitArbalest, DvergerHairMale, DvergerHairFemale
+
+[DvergerMage.0]
+ConditionHasItem=DvergerHairMale, DvergerHairFemale, Dverger_melee, DvergerStaffFire_fireball, DvergerStaffFire, DvergerSuitFire, DvergerStaffFire_clusterbomb, DvergerStaffIce_icebolt, DvergerStaffIce, DvergerStaffNova, DvergerSuitIce, DvergerStaffSupport_buff, DvergerStaffHeal_heal, DvergerStaffHeal, DvergerSuitSupport, DvergerMistile
+
+[DvergerMageFire.0]
+ConditionHasItem=Dverger_melee, DvergerStaffFire_fireball, DvergerStaffFire, DvergerSuitFire, DvergerStaffFire_clusterbomb, DvergerHairMale, DvergerHairFemale
+
+[DvergerMageIce.0]
+ConditionHasItem=Dverger_melee, DvergerStaffIce_icebolt, DvergerStaffNova, DvergerSuitIce, DvergerStaffIce, DvergerHairMale, DvergerHairFemale
+
+[DvergerMageSupport.0]
+ConditionHasItem=DvergerStaffSupport_buff, DvergerStaffHeal, DvergerStaffHeal_heal, DvergerSuitSupport, DvergerMistile, DvergerHairMale, DvergerHairFemale
+
+[DvergerTest.0]
+ConditionHasItem=GoblinShaman_attack_poke, GoblinShaman_attack_fireball, GoblinShaman_Staff_Bones, GoblinShaman_Headdress_antlers, GoblinShaman_Staff_Feathers, GoblinShaman_Headdress_feathers
+
 [Eikthyr.0]
 ConditionHasItem=Eikthyr_antler, Eikthyr_charge, Eikthyr_stomp
 
@@ -49,6 +70,9 @@ ConditionHasItem=Fenring_attack_fireclaw_double, Fenring_attack_fireclaw, Fenrin
 
 [gd_king.0]
 ConditionHasItem=gd_king_rootspawn, gd_king_scream, gd_king_shoot, gd_king_stomp
+
+[Gjall.0]
+ConditionHasItem=gjall_attack_spit, gjall_attack_egg, gjall_attack_shake, gjall_attack_taunt
 
 [Goblin.0]
 ConditionHasItem=GoblinLoin, GoblinHelmet, GoblinArmband, GoblinShoulders, GoblinLegband, ShieldWood, GoblinClub, GoblinSpear, GoblinSword, GoblinTorch
@@ -77,8 +101,17 @@ ConditionHasItem=Greydwarf_shaman_attack, Greydwarf_attack, Greydwarf_shaman_hea
 [Greyling.0]
 ConditionHasItem=Greyling_attack
 
+[Hare.0]
+ConditionHasItem=
+
 [Hatchling.0]
 ConditionHasItem=hatchling_spit_cold
+
+[Hen.0]
+ConditionHasItem=boar_base_attack
+
+[Hive.0]
+ConditionHasItem=hive_attack_aoe, hive_attack_punch, hive_attack_throw, hive_attack_ranged
 
 [Leech.0]
 ConditionHasItem=Leech_BiteAttack
@@ -94,6 +127,18 @@ ConditionHasItem=
 
 [Neck.0]
 ConditionHasItem=Neck_BiteAttack
+
+[Seeker.0]
+ConditionHasItem=seeker_takeoff, seeker_land, seeker_pincers, seeker_claw_left, seeker_claw_right, seeker_groundslam, seeker_groundslam_flying
+
+[SeekerBrood.0]
+ConditionHasItem=babyseeker_attack
+
+[SeekerBrute.0]
+ConditionHasItem=SeekerBrute_Taunt, SeekerBrute_ram, SeekerBrute_bite, SeekerBrute_groundslam
+
+[SeekerQueen.0]
+ConditionHasItem=SeekerQueen_Teleport, SeekerQueen_Rush, SeekerQueen_Bite, SeekerQueen_Call, SeekerQueen_Spit, SeekerQueen_Slap, SeekerQueen_PierceAOE
 
 [Serpent.0]
 ConditionHasItem=Serpent_attack, Serpent_taunt
@@ -112,6 +157,12 @@ ConditionHasItem=StoneGolem_hat, stonegolem_attack1_spike, stonegolem_attack3_sp
 
 [Surtling.0]
 ConditionHasItem=imp_fireball_attack
+
+[TheHive.0]
+ConditionHasItem=gjall_attack_spit, gjall_attack_egg
+
+[Tick.0]
+ConditionHasItem=tick_attack_attach
 
 [TrainingDummy.0]
 ConditionHasItem=
