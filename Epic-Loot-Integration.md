@@ -14,7 +14,7 @@ CharacterDrop example of bonemass set to always drop a pair of epic pants.
 
 ``` INI
 [Bonemass.10]
-ItemName = ArmorBronzeLegs
+PrefabName = ArmorBronzeLegs
 
 [Bonemass.10.EpicLoot]
 RarityWeightEpic = 1
