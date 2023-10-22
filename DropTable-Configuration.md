@@ -95,6 +95,7 @@ UniqueIDs = HeimdallLegs
 | ConditionDistanceToCenterMax | float | 0 | 3000 | Maximum distance to center of map, within which drop is enabled. 0 means limitless |
 | SetQualityLevel | float | -1 | 10 | Sets the quality level of the item. If 0 or less, uses default quality level of drop |
 | SetDurability | float | -1 | 550 | Sets the durability of the item. Does not change max durability. If less than 0, uses default |
+| DisableResourceModifierScaling | bool | false | true | Disables resource scaling from world-modifiers if true |
 
 ## Supplemental Files
 
