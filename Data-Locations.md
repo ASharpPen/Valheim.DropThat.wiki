@@ -12,6 +12,7 @@ DevWall1
 DevFloor1
 DevGround1
 DevGround2
+DevSpawnTest
 
 [Meadows]
 StoneCircle
@@ -39,6 +40,7 @@ ShipSetting01
 Hugintest
 Runestone_Meadows
 Runestone_Boars
+Hildir_camp
 
 [Swamp]
 Grave1
@@ -80,6 +82,7 @@ MountainWell1
 MountainCave01
 Runestone_Mountains
 MountainCave02
+Hildir_cave
 
 [BlackForest]
 Greydwarf_camp1
@@ -115,6 +118,7 @@ ShipWreck02
 ShipWreck03
 ShipWreck04
 Runestone_BlackForest
+Hildir_crypt
 
 [Plains]
 GoblinKing
@@ -142,6 +146,7 @@ Runestone_Plains
 TarPit1
 TarPit2
 TarPit3
+Hildir_plainsfortress
 
 [AshLands]
 Meteorite
