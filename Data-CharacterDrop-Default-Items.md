@@ -68,6 +68,12 @@ ConditionHasItem=Fenring_taunt, Fenring_attack_claw, Fenring_attack_jump
 [Fenring_Cultist.0]
 ConditionHasItem=Fenring_attack_fireclaw_double, Fenring_attack_fireclaw, Fenring_attack_flames
 
+[Fenring_Cultist_Hildir.0]
+ConditionHasItem=Fenring_attack_iceclaw_double, Fenring_attack_iceclaw, Fenring_attack_frost, Fenring_attack_IceNova
+
+[Fenring_Cultist_Hildir_nochest.0]
+ConditionHasItem=Fenring_attack_iceclaw_double, Fenring_attack_iceclaw, Fenring_attack_frost, Fenring_attack_IceNova
+
 [gd_king.0]
 ConditionHasItem=gd_king_rootspawn, gd_king_scream, gd_king_shoot, gd_king_stomp
 
@@ -83,11 +89,26 @@ ConditionHasItem=GoblinLoin, GoblinHelmet, GoblinArmband, GoblinShoulders, Gobli
 [GoblinBrute.0]
 ConditionHasItem=GoblinBrute_Attack, GoblinBrute_RageAttack, GoblinBrute_Taunt, GoblinBrute_ArmGuard, GoblinBrute_Backbones, GoblinBrute_HipCloth, GoblinBrute_ShoulderGuard, GoblinBrute_LegBones, GoblinBrute_ExecutionerCap
 
+[GoblinBrute_Hildir.0]
+ConditionHasItem=GoblinBrute_Attack, GoblinBrute_RageAttack, GoblinBrute_Taunt, GoblinBrute_HipCloth, GoblinBrute_ShoulderGuard
+
+[GoblinBruteBros.0]
+ConditionHasItem=GoblinBruteBros_Attack, GoblinBruteBros_RageAttack, GoblinBrute_Taunt, GoblinBrute_HipCloth, GoblinBrute_ShoulderGuard, GoblinShaman_attack_fireball_hildir, GoblinShaman_attack_protect_hildir
+
+[GoblinBruteBros_nochest.0]
+ConditionHasItem=GoblinBruteBros_Attack, GoblinBruteBros_RageAttack, GoblinBrute_Taunt, GoblinBrute_HipCloth, GoblinBrute_ShoulderGuard, GoblinShaman_attack_fireball_hildir, GoblinShaman_attack_protect_hildir
+
 [GoblinKing.0]
 ConditionHasItem=GoblinKing_Beam, GoblinKing_Meteors, GoblinKing_Nova, GoblinKing_Taunt
 
 [GoblinShaman.0]
 ConditionHasItem=GoblinShaman_attack_protect, GoblinShaman_attack_poke, GoblinShaman_attack_fireball, GoblinShaman_Staff_Bones, GoblinShaman_Headdress_antlers, GoblinShaman_Staff_Feathers, GoblinShaman_Headdress_feathers
+
+[GoblinShaman_Hildir.0]
+ConditionHasItem=GoblinShaman_attack_protect, GoblinShaman_attack_poke, GoblinShaman_attack_fireball, GoblinShaman_Staff_Hildir
+
+[GoblinShaman_Hildir_nochest.0]
+ConditionHasItem=GoblinShaman_attack_protect, GoblinShaman_attack_poke, GoblinShaman_attack_fireball, GoblinShaman_Staff_Hildir
 
 [Greydwarf.0]
 ConditionHasItem=Greydwarf_attack, Greydwarf_throw
@@ -146,6 +167,12 @@ ConditionHasItem=Serpent_attack, Serpent_taunt
 [Skeleton.0]
 ConditionHasItem=ShieldWood, ShieldBronzeBuckler, skeleton_sword, skeleton_bow
 
+[Skeleton_Hildir.0]
+ConditionHasItem=skeleton_sword_hildir, skeleton_hildir_firenova
+
+[Skeleton_Hildir_nochest.0]
+ConditionHasItem=skeleton_sword_hildir, skeleton_hildir_firenova
+
 [Skeleton_NoArcher.0]
 ConditionHasItem=ShieldWood, ShieldBronzeBuckler, skeleton_sword
 
@@ -178,4 +205,6 @@ ConditionHasItem=Wolf_Attack1, Wolf_Attack2, Wolf_Attack3
 
 [Wraith.0]
 ConditionHasItem=wraith_melee
+
+
 ```
