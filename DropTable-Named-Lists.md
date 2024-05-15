@@ -29,22 +29,22 @@ Note that while `DropTable` configs usually require an initial section filled ou
 ```INI
 [DefaultCoinDrops.100]
 PrefabName = Coins
-SetAmountMin = 1
-SetAmountMax = 1
+AmountMin = 1
+AmountMax = 1
 ConditionDistanceToCenterMin=0
 ConditionDistanceToCenterMax=1000
 
 [DefaultCoinDrops.101]
 PrefabName = Coins
-SetAmountMin = 10
-SetAmountMax = 10
+AmountMin = 10
+AmountMax = 10
 ConditionDistanceToCenterMin=1000
 ConditionDistanceToCenterMax=3000
 
 [DefaultCoinDrops.102]
 PrefabName = Coins
-SetAmountMin = 100
-SetAmountMax = 100
+AmountMin = 100
+AmountMax = 100
 ConditionDistanceToCenterMin=3000
 ```
 
@@ -57,30 +57,30 @@ Lets add some drops intended to override the vanilla drops when used, by using I
 ```INI
 [DefaultCoinDrops.100]
 PrefabName = Coins
-SetAmountMin = 1
-SetAmountMax = 1
+AmountMin = 1
+AmountMax = 1
 ConditionDistanceToCenterMin=0
 ConditionDistanceToCenterMax=1000
 
 [DefaultCoinDrops.101]
 PrefabName = Coins
-SetAmountMin = 10
-SetAmountMax = 10
+AmountMin = 10
+AmountMax = 10
 ConditionDistanceToCenterMin=1000
 ConditionDistanceToCenterMax=3000
 
 [DefaultCoinDrops.102]
 PrefabName = Coins
-SetAmountMin = 100
-SetAmountMax = 100
+AmountMin = 100
+AmountMax = 100
 ConditionDistanceToCenterMax=3000
 
 [TreeLogDefaultList.0]
 PrefabName = ArmorLeatherLegs
-SetAmountMin = 1
-SetAmountMax = 1
-SetQualityLevel = 10
-SetAmountLimit = 1
+AmountMin = 1
+AmountMax = 1
+QualityLevel = 10
+AmountLimit = 1
 
 [TreeLogDefaultList.0.EpicLoot]
 RarityWeightUnique = 1
@@ -91,8 +91,8 @@ PrefabName = Coins
 
 [TreeLogDefaultList.2]
 PrefabName = Wood
-SetAmountMin = 10
-SetAmountMax = 10
+AmountMin = 10
+AmountMax = 10
 
 [TreeLogDefaultList.3]
 PrefabName = IronScrap

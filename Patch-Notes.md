@@ -1,5 +1,51 @@
 
 # Changelog
+- v3.0.0:
+  - Compatibility: Valheim v0.218.15.
+	- Almost complete rewrite of the code. Config loading time should be almost unnoticeable now, even for many- or large config files.
+	- Improved feedback when loading configs. If config has typos or unrecognized options, the file and line will be written as warnings in the log on load.
+	- Added command: `dropthat:reload`, triggers a reload of all configs. This will also reload nearby objects with drop tables (which turns out, is almost everything), to ensure the loaded drops are applied correctly. Requires being an admin if on a server.
+	- Simplfied name of options starting with `Set`, such as `SetChanceToDrop` to `ChanceToDrop`. The old naming will still work but will be considered deprecated.
+	- New options:
+		- CharacterDrop: `Enable`. Finally added a simple toggle for just enabling / disabling a drop.
+		- CharacterDrop: `ConditionNotGlobalKeys`
+		- DropTable: `Enable`
+		- DropTable: `GlobalKeysAll`
+		- DropTable: `GlobalKeysNotAny`
+		- DropTable: `GlobalKeysNotAll`
+		- DropTable: `ConditionWithinCircle`
+	- Removed options from `drop_that.cfg`:
+		- DropTable: ClearAllExisting
+		- DropTable: ClearAllExistingWhenModified
+		- DropTable: AlwaysAppend
+	- Added new debugging options to `drop_that.cfg`:
+		- DropTable: WriteLoadedDropTableDropsToFile
+		- DropTable: WriteDropTablesToFileAfterChanges
+		- CharacterDrop: WriteLoadedCharacterDropsToFile
+		- CharacterDrop: WriteCharacterDropsToFileAfterChanges
+- v2.3.13:
+	- Fixed: Unable to datamine dungeons if nothing else had caused them to load. Result was a bunch of unity logs about rooms not being loaded.
+- v2.3.12:
+	- Compatibility: Valheim v0.217.46.
+- v2.3.11:
+	- Fixed: Compatibility with Valheim v.0.217.29. Serialization issue when syncing configs from servers resolved.
+	- Added soft-dependency for LocalizationCache, to help it get loaded earlier.
+- v2.3.10:
+	- Added DisableResourceModifierScaling to both CharacterDrop and DropTable settings.
+	- Added support for world-modifier resource scaling when using DropTable configs.
+- v2.3.9:
+	- Fixed: Compatibility with Valheim v.0.217.14.
+- v2.3.8:
+	- Fixed: Vanilla bug that causes the internal name of rocks to change. This resulted in Drop That configs for DropTables coming from MineRock5 to be unable to work.
+- v2.3.7:
+	- Fixed: Compatibility with Valheim v0.216.9.
+- v2.3.6:
+	- Fixed potential null-reference error when using ConditionHitByEntityTypeRecently, and improved fallback for edge cases.
+- v2.3.5:
+	- Compatibility with Epic Loot v0.9.5.
+- v2.3.4:
+	- Fixed sync when having a large amount of configs.
+	- Additional null check while recording hits.
 - v2.3.3:
 	- Fixed DropTable Epic Loot modifier. Items should now properly be able to roll with non-unique rarity.
 	- Fixed detection of Spawn That installation.
