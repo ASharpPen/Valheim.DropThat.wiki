@@ -110,17 +110,17 @@ Lets start by using our default coin drop list, and add it to a few different en
 
 ```INI
 [Seagal]
-SetDropChance=100
-SetDropOnlyOnce=False
-SetDropMin=1
-SetDropMax=1
+DropChance=100
+DropOnlyOnce=False
+DropMin=1
+DropMax=1
 UseDropList=DefaultCoinDrops
 
 [TreasureChest_blackforest]
-SetDropChance=100
-SetDropOnlyOnce=True
-SetDropMin=2
-SetDropMax=3
+DropChance=100
+DropOnlyOnce=True
+DropMin=2
+DropMax=3
 UseDropList=DefaultCoinDrops
 ```
 
@@ -128,56 +128,56 @@ There we go! This is equivalent to having written:
 
 ```INI
 [Seagal]
-SetDropChance=100
-SetDropOnlyOnce=False
-SetDropMin=1
-SetDropMax=1
+DropChance=100
+DropOnlyOnce=False
+DropMin=1
+DropMax=1
 
 [Seagal.100]
 PrefabName = Coins
-SetAmountMin = 1
-SetAmountMax = 1
+AmountMin = 1
+AmountMax = 1
 ConditionDistanceToCenterMin=0
 ConditionDistanceToCenterMax=1000
 
 [Seagal.101]
 PrefabName = Coins
-SetAmountMin = 10
-SetAmountMax = 10
+AmountMin = 10
+AmountMax = 10
 ConditionDistanceToCenterMin=1000
 ConditionDistanceToCenterMax=3000
 
 [Seagal.102]
 PrefabName = Coins
-SetAmountMin = 100
-SetAmountMax = 100
+AmountMin = 100
+AmountMax = 100
 ConditionDistanceToCenterMin=3000
 
 [TreasureChest_blackforest]
 PrefabName = Coins
-SetDropChance=100
-SetDropOnlyOnce=True
-SetDropMin=2
-SetDropMax=3
+DropChance=100
+DropOnlyOnce=True
+DropMin=2
+DropMax=3
 
 [TreasureChest_blackforest.100]
 PrefabName = Coins
-SetAmountMin = 1
-SetAmountMax = 1
+AmountMin = 1
+AmountMax = 1
 ConditionDistanceToCenterMin=0
 ConditionDistanceToCenterMax=1000
 
 [TreasureChest_blackforest.101]
 PrefabName = Coins
-SetAmountMin = 10
-SetAmountMax = 10
+AmountMin = 10
+AmountMax = 10
 ConditionDistanceToCenterMin=1000
 ConditionDistanceToCenterMax=3000
 
 [TreasureChest_blackforest.102]
 PrefabName = Coins
-SetAmountMin = 100
-SetAmountMax = 100
+AmountMin = 100
+AmountMax = 100
 ConditionDistanceToCenterMin=3000
 ```
 
@@ -191,24 +191,24 @@ Lets take a look at the named list we created for tree logs, by adding this to `
 
 ```INI
 [Seagal]
-SetDropChance=100
-SetDropOnlyOnce=False
-SetDropMin=1
-SetDropMax=1
+DropChance=100
+DropOnlyOnce=False
+DropMin=1
+DropMax=1
 UseDropList=DefaultCoinDrops
 
 [TreasureChest_blackforest]
-SetDropChance=100
-SetDropOnlyOnce=True
-SetDropMin=2
-SetDropMax=3
+DropChance=100
+DropOnlyOnce=True
+DropMin=2
+DropMax=3
 UseDropList=DefaultCoinDrops
 
 [beech_log_half]
-SetDropChance=100
-SetDropOnlyOnce=False
-SetDropMin=10
-SetDropMax=10
+DropChance=100
+DropOnlyOnce=False
+DropMin=10
+DropMax=10
 UseDropList=TreeLogDefaultList
 
 ```
@@ -219,32 +219,32 @@ Add entries using the same ID to that of beech half logs, disabling the Epic Loo
 
 ```INI
 [Seagal]
-SetDropChance=100
-SetDropOnlyOnce=False
-SetDropMin=1
-SetDropMax=1
+DropChance=100
+DropOnlyOnce=False
+DropMin=1
+DropMax=1
 UseDropList=DefaultCoinDrops
 
 [TreasureChest_blackforest]
-SetDropChance=100
-SetDropOnlyOnce=True
-SetDropMin=2
-SetDropMax=3
+DropChance=100
+DropOnlyOnce=True
+DropMin=2
+DropMax=3
 UseDropList=DefaultCoinDrops
 
 [beech_log_half]
-SetDropChance=100
-SetDropOnlyOnce=False
-SetDropMin=10
-SetDropMax=10
+DropChance=100
+DropOnlyOnce=False
+DropMin=10
+DropMax=10
 UseDropList=TreeLogDefaultList
 
 [beech_log_half.0]
 # Lets use vanilla settings.
 PrefabName=Wood
-SetTemplateWeight=1
-SetAmountMin=1
-SetAmountMax=1
+Weight=1
+AmountMin=1
+AmountMax=1
 
 [beech_log_half.3]
 PrefabName = Resin

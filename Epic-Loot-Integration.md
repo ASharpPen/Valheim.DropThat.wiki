@@ -24,12 +24,12 @@ DropTable example of adding a unique item to a chest.
 
 ```INI
 [TreasureChest_forestcrypt]
-SetDropChance=100
-SetDropOnlyOnce=True
+DropChance=100
+DropOnlyOnce=True
 
 [TreasureChest_forestcrypt.0]
 PrefabName=ArmorLeatherLegs
-SetTemplateWeight=1
+Weight=1
 ConditionBiomes=BlackForest
 
 [TreasureChest_forestcrypt.0.EpicLoot]
