@@ -1738,6 +1738,4 @@ SetChanceToDrop = 100
 SetDropOnePerPlayer = False
 SetScaleByLevel = True
 DisableResourceModifierScaling = False
-
-
 ```
