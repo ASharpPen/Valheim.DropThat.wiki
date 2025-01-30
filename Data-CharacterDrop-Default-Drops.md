@@ -3,8 +3,6 @@
 # The file is intended for debugging and investigating the drops from entities with a CharacterDrop (the name of the drop tables mostly used by creatures).
 # The entries listed here show the expected drops before any Drop That configs are applied.
 # Note, the actual dropping is calculated for each entity at run-time, so this file might not perfectly reflect the game state.
-# This file is not scanned by Drop That, and any changes done will therefore have no effect. Copy sections into a CharacterDrop config in the configs folder if you want to change things.
-# See https://github.com/ASharpPen/Valheim.DropThat/wiki/CharacterDrop-Configuration for additional details.
 
 [Abomination.0]
 PrefabName = TrophyAbomination
