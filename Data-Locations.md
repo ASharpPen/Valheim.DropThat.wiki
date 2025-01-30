@@ -1,19 +1,4 @@
 ```INI
-
-[None]
-Castle
-Fort1
-xmastree
-DevHouse1
-DevSoundTest
-DevHouse2
-DevHouse3
-DevWall1
-DevFloor1
-DevGround1
-DevGround2
-DevSpawnTest
-
 [Meadows]
 StoneCircle
 StartTemple
@@ -65,6 +50,7 @@ ShipWreck02
 ShipWreck03
 ShipWreck04
 Runestone_Swamps
+BogWitch_Camp
 
 [Mountain]
 StoneTowerRuins04
@@ -149,7 +135,30 @@ TarPit3
 Hildir_plainsfortress
 
 [AshLands]
-Meteorite
+FaderLocation
+PlaceofMystery1
+PlaceofMystery2
+PlaceofMystery3
+CharredFortress
+FortressRuins
+CharredRuins1
+Runestone_Ashlands
+LeviathanLava
+SulfurArch
+CharredStone_Spawner
+VoltureNest
+CharredTowerRuins1
+CharredTowerRuins1_dvergr
+CharredTowerRuins2
+CharredTowerRuins3
+AshlandRuins
+MorgenHole1
+MorgenHole2
+MorgenHole3
+CharredRuins2
+CharredRuins3
+CharredRuins4
+DevWallAsh
 
 [Ocean]
 ShipWreck01
@@ -185,5 +194,4 @@ Mistlands_Swords1
 Mistlands_Swords2
 Mistlands_Swords3
 Runestone_Mistlands
-
 ```
