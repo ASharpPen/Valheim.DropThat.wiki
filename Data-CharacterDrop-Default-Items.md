@@ -1,4 +1,7 @@
+Note: This table might be outdated. There seems to be a bug in the current version of Drop That that causes the item datamining to not find anything.
+
 ```INI
+
 [Abomination.0]
 ConditionHasItem=Abomination_attack1, Abomination_attack2, Abomination_attack3
 
