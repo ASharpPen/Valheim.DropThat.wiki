@@ -94,20 +94,28 @@ ConditionBiomes = Blackforest, Meadows
 | ConditionNotAfternoon | bool | false | true | If true, will not drop during afternoon |
 | ConditionNotNight | bool | false | true | If true, will not drop during night |
 | ConditionEnvironments | string | | Misty, Thunderstorm | List of environment names that allow the item to drop while they are active. Leave empty to always allow |
+| ConditionNotEnvironments | string | | Misty, Thunderstorm | List of environment names that disable the drop while they are active. Leave empty to always allow |
 | ConditionGlobalKeys | string | | defeated_eikthyr, defeated_gdking | List of global keys names that allow the item to drop while they are active. Leave empty to always allow |
 | ConditionNotGlobalKeys | string | | defeated_eikthyr, defeated_gdking | List of global key names that stop the item from dropping if any are detected |
 | ConditionBiomes | string | | Meadows, Swamp | List of biome names that allow the item to drop while they are active. Leave empty to always allow |
+| ConditionNotBiomes | string | | Meadows, Swamp | List of biome names that disables the drop. The biome is determined upon spawn. Leave empty to always allow |
 | ConditionCreatureStates | string | | Tamed, Event | List of creature states for which the item drop. If empty, allows all |
 | ConditionNotCreatureStates | string | | Tamed, Event | List of creature states for which the item will not drop. If empty, allows all |
 | ConditionHasItem | string | | skeleton_bow |  List of items (prefab names) that will enable this drop. If empty, allows all |
 | ConditionFaction | string | | Undead, Boss | List of factions that will enable this drop. If empty, allows all |
 | ConditionNotFaction | string | | Undead, Boss | List of factions that will disable this drop. If empty, this condition is ignored |
 | ConditionLocation | string | | Runestone_Boars, FireHole | List of location names. When mob spawned in one of the listed locations, this drop is enabled |
+| ConditionNotLocation | string | | Runestone_Boars, FireHole | List of location names. When mob is spawned in a location that is not listed, this drop is enabled |
 | ConditionKilledByDamageType | string | | Blunt, Fire | List of damage types that will enable this drop, if they were part of the final killing blow. If empty, allows all |
+| ConditionNotKilledByDamageType | string | | Blunt, Fire | List of damage types that will disable this drop, if they were part of the final killing blow. If empty, this condition is ignored |
 | ConditionKilledWithStatus | string | | Burning, Smoked | List of statuses that mob had any of while dying, to enable this drop. If empty, allows all |
-| ConditionKilledWithStatuses | string | | Burning, Smoked | List of statuses that mob must have had all of while dying, to enable this drop. If empty, allows all |
+| ConditionNotKilledWithStatus | string | | Burning, Smoked | List of statuses that will enable this drop, if none were present at the mobs death. If empty, this condition is ignored |
+| ConditionKilledWithStatuses | string | | Burning, Smoked | List of statuses that will enable this drop, if all were not present at the time of the mobs death. If empty, this condition is ignored |
+| ConditionNotKilledWithStatuses | string | | Burning, Smoked | List of statuses that mob must have had all of while dying, to enable this drop. If empty, allows all |
 | ConditionKilledBySkillType | string | | Swords, Unarmed | List of skill types that will enable this drop, if they were listed as the skill causing the damage of the final killing blow. If empty, allows all |
+| ConditionNotKilledBySkillType | string | | Swords, Unarmed | List of skill types that will disable this drop if they were listed as the skill causing the damage of the final killing blow. If empty, this condition is ignored |
 | ConditionKilledByEntityType | string | | Player, Creature, Other | List of entity types that if causing the last hit, will enable this drop. If empty, this condition is ignored |
+| ConditionNotKilledByEntityType | string | | Player, Creature, Other | List of entity types that if causing the last hit will disable this drop. If empty, this condition is ignored |
 | ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center of map, for drop to be enabled |
 | ConditionDistanceToCenterMax | float | 0 | 3000 | Maximum distance to center of map, within which drop is enabled. 0 means limitless |
 | ConditionHitByEntityTypeRecently | string | | Player, Creature, Other | List of entity types. If any of the listed types have hit the creature recently (default 60 seconds), drop is enabled. If empty, this condition is ignored |

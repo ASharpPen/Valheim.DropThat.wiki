@@ -103,6 +103,12 @@ UniqueIDs = HeimdallLegs
 | QualityLevel | float | -1 | 10 | Sets the quality level of the item. If 0 or less, uses default quality level of drop |
 | Durability | float | -1 | 550 | Sets the durability of the item. Does not change max durability. If less than 0, uses default |
 | DisableResourceModifierScaling | bool | false | true | Disables resource scaling from world-modifiers if true |
+| ConditionNotBiomes | string | | Meadows, BlackForest | Biomes in which drop is disabled. If empty, condition will be ignored | 
+| ConditionNotEnvironments | string | | Misty, Thunderstorm | List of environment names that disable the drop while they are active. Leave empty to always allow |
+| ConditionNotLocation | string | | Runestone_Boars, FireHole | List of location names. When spawned in one of the listed locations, this drop is disabled |
+| ConditionNotWithinCircle.CenterX | float | 0 | -25 | Center X coordinate of circle within which drop is disabled |
+| ConditionNotWithinCircle.CenterZ | float | 0 | 123 | Center Z coordinate of circle within which drop is disabled |
+| ConditionNotWithinCircle.Radius | float | -1 | 420 | Radius of circle within which drop is disabled |
 
 ## Supplemental Files
 
