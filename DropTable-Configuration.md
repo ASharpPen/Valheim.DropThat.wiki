@@ -63,6 +63,36 @@ RarityWeightUnique = 1
 UniqueIDs = HeimdallLegs
 ```
 
+## Custom Files
+
+By default, Drop That will load additional configurations from configs with names following the pattern `drop_that.drop_table.*.cfg`.
+
+This allows for adding your own custom templates to Drop That. Eg. `drop_that.drop_table.my_custom_configuration.cfg`
+
+The custom configuration files expects the same structure as `drop_that.drop_table.cfg`.
+
+## Named Lists
+
+When the same set of configurations are needed again and again, named lists can be assigned to entities for use as defaults, instead of having to copy-paste. As with the supplemental files, these can be placed in any sub-folder of bepinex/config.
+
+You can have as many of these files as you want.
+
+Named lists are loaded based on file name pattern `drop_that.drop_table_list.*.cfg` 
+Eg. `drop_that.drop_table_list.my_amazing_lists.cfg`
+
+The format used in the lists is `[<YourListName>.<ID>]`, with the same drop settings as for `drop_that.drop_table.cfg`.
+
+Eg. 
+```INI
+[MyMeatsplosionList.0]
+PrefabName = RawMeat
+SetAmountMin = 100
+SetAmountMax = 500
+
+[MyMeatsplosionList.1]
+PrefabName = RawMeat
+```
+
 ## Config Options
 
 | Setting | Type | Default | Example | Description |
@@ -110,32 +140,3 @@ UniqueIDs = HeimdallLegs
 | ConditionNotWithinCircle.CenterZ | float | 0 | 123 | Center Z coordinate of circle within which drop is disabled |
 | ConditionNotWithinCircle.Radius | float | -1 | 420 | Radius of circle within which drop is disabled |
 
-## Supplemental Files
-
-By default, Drop That will load additional configurations from configs with names following the pattern `drop_that.drop_table.*.cfg`.
-
-This allows for adding your own custom templates to Drop That. Eg. `drop_that.drop_table.my_custom_configuration.cfg`
-
-The supplemental configuration expects the same structure as `drop_that.drop_table.cfg`.
-
-## Named Lists
-
-When the same set of configurations are needed again and again, named lists can be assigned to entities for use as defaults, instead of having to copy-paste. As with the supplemental files, these can be placed in any sub-folder of bepinex/config.
-
-You can have as many of these files as you want.
-
-Named lists are loaded based on file name pattern `drop_that.drop_table_list.*.cfg` 
-Eg. `drop_that.drop_table_list.my_amazing_lists.cfg`
-
-The format used in the lists is `[<YourListName>.<ID>]`, with the same drop settings as for `drop_that.drop_table.cfg`.
-
-Eg. 
-```INI
-[MyMeatsplosionList.0]
-PrefabName = RawMeat
-SetAmountMin = 100
-SetAmountMax = 500
-
-[MyMeatsplosionList.1]
-PrefabName = RawMeat
-```

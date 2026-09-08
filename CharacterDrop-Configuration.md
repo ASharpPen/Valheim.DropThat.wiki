@@ -65,6 +65,36 @@ ConditionGlobalKeys = defeated_bonemass
 ConditionBiomes = Blackforest, Meadows
 ```
 
+## Custom Files
+
+By default, Drop That will load additional configurations from configs with names following the pattern `drop_that.character_drop.*.cfg`.
+
+This allows for adding your own custom templates to Drop That. Eg. `drop_that.character_drop.my_custom_configuration.cfg`
+
+The custom configuration files expects the same structure as `drop_that.character_drop.cfg`.
+
+## Named Lists
+
+When the same set of configurations are needed again and again, named lists can be assigned to entities for use as defaults, instead of having to copy-paste. As with the supplemental files, these can be placed in any sub-folder of bepinex/config.
+
+You can have as many of these files as you want.
+
+Named lists are loaded based on file name pattern `drop_that.character_drop_list.*.cfg` 
+Eg. `drop_that.character_drop_list.my_amazing_lists.cfg`
+
+The format used in the lists is `[<YourListName>.<ID>]`, with the same drop settings as for `drop_that.character_drop.cfg`.
+
+Eg. 
+```INI
+[MyMeatsplosionList.0]
+PrefabName = RawMeat
+SetAmountMin = 100
+SetAmountMax = 500
+
+[MyMeatsplosionList.1]
+PrefabName = RawMeat
+```
+
 ## Config Options
 
 | Setting | Type | Default | Example | Description |
@@ -121,32 +151,3 @@ ConditionBiomes = Blackforest, Meadows
 | ConditionHitByEntityTypeRecently | string | | Player, Creature, Other | List of entity types. If any of the listed types have hit the creature recently (default 60 seconds), drop is enabled. If empty, this condition is ignored |
 | DisableResourceModifierScaling | bool | false | true | Disables resource scaling from world-modifiers if true |
 
-## Supplemental Files
-
-By default, Drop That will load additional configurations from configs with names following the pattern `drop_that.character_drop.*.cfg`.
-
-This allows for adding your own custom templates to Drop That. Eg. `drop_that.character_drop.my_custom_configuration.cfg`
-
-The supplemental configuration expects the same structure as `drop_that.character_drop.cfg`.
-
-## Named Lists
-
-When the same set of configurations are needed again and again, named lists can be assigned to entities for use as defaults, instead of having to copy-paste. As with the supplemental files, these can be placed in any sub-folder of bepinex/config.
-
-You can have as many of these files as you want.
-
-Named lists are loaded based on file name pattern `drop_that.character_drop_list.*.cfg` 
-Eg. `drop_that.character_drop_list.my_amazing_lists.cfg`
-
-The format used in the lists is `[<YourListName>.<ID>]`, with the same drop settings as for `drop_that.character_drop.cfg`.
-
-Eg. 
-```INI
-[MyMeatsplosionList.0]
-PrefabName = RawMeat
-SetAmountMin = 100
-SetAmountMax = 500
-
-[MyMeatsplosionList.1]
-PrefabName = RawMeat
-```

@@ -38,5 +38,3 @@ Drop That needs to be installed on all clients and on server to work.
 
 From v1.4.0 clients will request the configurations currently loaded by the server, and use those without affecting the clients config files.
 This means you should be able to have server-specific configurations, and the client can have its own setup for singleplayer.
-
-# FAQ

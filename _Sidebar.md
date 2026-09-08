@@ -1,50 +1,37 @@
-### [Intro](Home)
-- [Features](Home#features)
-- [How does it work?](Home#how-does-it-work)
-- [Client / Server](Home#client--server)
-- [FAQ](Home#faq)
+### General
+- [Intro](Home)
+- [Getting Started](Getting-Started)
+- [Config Type Overview](Config-Types)
+- [Config Load Order](Config-Load-Order)
+- [Config Format](Config-Format)
 
 ### Tutorials
+
+- [CharacterDrop - Adding drops](CharacterDrop-Tutorial-Add)
+- [CharacterDrop - Modifying drops](CharacterDrop-Tutorial-Modify)
+- [CharacterDrop - Disabling drops](CharacterDrop-Tutorial-Disable)
+- [DropTable - Adding drops](DropTable-Tutorial-Add)
+- [DropTable - Modifying drops](DropTable-Tutorial-Modify)
+- [DropTable - Disabling drops](DropTable-Tutorial-Disable)
 - [CharacterDrop - Named Lists](CharacterDrop-Named-Lists)
-	- [Prepare File](CharacterDrop-Named-Lists#Prepare-File)
-	- [Create list](CharacterDrop-Named-Lists#Creating-List)
-	- [Use list](CharacterDrop-Named-Lists#Using-List)
-	- [Override list](CharacterDrop-Named-Lists#Overriding-List-Entries)
 - [DropTable - Named Lists](DropTable-Named-Lists)
-	- [Prepare File](DropTable-Named-Lists#Prepare-File)
-	- [Create list](DropTable-Named-Lists#Creating-List)
-	- [Use list](DropTable-Named-Lists#Using-List)
-	- [Override list](DropTable-Named-Lists#Overriding-List-Entries)
 
-### [Patch Notes](Patch-Notes)
-- [v2.0.0](Patch-Notes-v2.0.0)
+### Tutorials - Community
+- [Increasing wood and ore](Community-Tutorial-Increased-Wood-And-Ore.md)
 
-### [Config Types](Config-Types)
+### Config Types
 - [General](General-Configuration)
 - [CharacterDrop](CharacterDrop-Configuration)
-	- [Example](CharacterDrop-Configuration#Example)
 	- [Config Options](CharacterDrop-Configuration#Config-Options)
-	- [Supplemental Files](CharacterDrop-Configuration#Supplemental-Files)
-	- [Lists](CharacterDrop-Configuration#Named-Lists)
 - [DropTable](DropTable-Configuration)
-	- [Example](DropTable-Configuration#Example)
 	- [Config Options](DropTable-Configuration#Config-Options)
-	- [Supplemental Files](DropTable-Configuration#Supplemental-Files)
-	- [Lists](DropTable-Configuration#Named-Lists)
 
-### Mod-specific Configuration
+### Additional Config Options for other Mods
 - [Epic Loot](Epic-Loot-Integration)
-	- [Example](Epic-Loot-Integration#Example)
 	- [Config Options](Epic-Loot-Integration#Config-Options)
 - [Creature Level and Loot Control](creature-level-and-loot-control-integration)
-	- [CharacterDrop Example](creature-level-and-loot-control-integration#characterdrop-example)
 	- [CharacterDrop Config Options](creature-level-and-loot-control-integration#characterdrop-config-options)
-	- [DropTable Example](creature-level-and-loot-control-integration#DropTable-example)
 	- [DropTable Config Options](creature-level-and-loot-control-integration#DropTable-config-options)
-	- [Field Options](creature-level-and-loot-control-integration#field-options)
-		- [Boss Affixes](creature-level-and-loot-control-integration#boss-affixes)
-		- [Extra Effects](creature-level-and-loot-control-integration#extra-effects)
-		- [Infusions](creature-level-and-loot-control-integration#infusions)
 - [Spawn That](Spawn-That-Integration)
 
 ### [Field Options](field-options)
