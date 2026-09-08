@@ -1,7 +1,5 @@
 # Getting Started
 
-This is intended to guide you through an initial setup and simple usage of Drop That, with a bit of explanation of how the loot tables involved work.
-
 ## Core Concept - Loot Tables
 
 We will start off with the main one, loot tables.
@@ -57,16 +55,27 @@ If you want to explore yourself, the simplest way is to either have Drop That ge
 
 See [General Config](https://github.com/ASharpPen/Valheim.DropThat/wiki/General-Configuration) for toggling the datamining and debug options of Drop That.
 
-## Tutorials
+## Adding a drop to a boar
 
-| Type | Tutorial | Description |
-| - | - | - |
-| CharacterDrop | Adding drops | This will show an example adding Coins as a drop when a Boar is killed. |
-| CharacterDrop | Modifying drops | This will show an example of changing a Boars RawMeat drop to Coins. |
-| CharacterDrop | Disabling drops | This will show an example of disabling the RawMeat drop of a Boar. |
-| DropTable | Adding drops | This will show an example adding RawMeat as a drop when a tree half-log is destroyed. |
-| DropTable | Modifying drops | This will show an example changing the Wood dropped by a tree half-log to RawMeat. |
-| DropTable | Disabling drops | This will show an example of disabling the Wood dropped by a tree half-log. |
+- Go to your `BepInEx/Config` folder.
+- Open the `drop_that.character_drop.cfg`.
+- Add the following to the end of it.
+
+```INI
+[Boar.123]
+PrefabName = Coins
+```
+
+## Adding a drop to a tree
+
+- Go to your `BepInEx/Config` folder.
+- Open the `drop_that.drop_table.cfg`.
+- Add the following to the end of it.
+
+```INI
+[FirTree.123]
+PrefabName = RawMeat
+```
 
 ## Advanced usage
 
@@ -85,3 +94,31 @@ ConditionKilledBySkillType = Swords
 ConditionKilledByEntityType = Player
 ```
 
+### The Details
+
+Drop That figures out what settings belong to which loot table using the section headers above and the file name. Such as:
+
+```INI
+[<PrefabName>]
+# General settings here
+# ...
+
+[<PrefabName>.<ID>]
+# Individual drop settings here
+# ...
+```
+
+PrefabName is the name of the object to modify, and the ID is a value from 0 and up, which indicates where to place the drop in the loot table. If an ID matches an existing one, it will override, if it doesn't exist, it will be created.
+Drop That automatically gives ID's when loading up as its not part of Valheim itself, so be aware these can change by other mods or if the devs change the vanilla tables. They can also get missed entirely, if a mod adds them after Drop That has loaded the table.
+The ID's are assigned sequentially from 0, so if vanilla had 3 drops, they will be ID 0, 1, and 2. And if some mod then adds 2 more drops, those will be ID 3 and 4.
+
+Multiple drops can be modified by repeating the [<PrefabName>.<ID>], using the same name and a different ID.
+
+Eg. 
+```INI
+[Boar.0]
+...
+
+[Boar.1]
+...
+```
