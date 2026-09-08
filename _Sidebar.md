@@ -17,7 +17,7 @@
 - [DropTable - Named Lists](DropTable-Named-Lists)
 
 ### Tutorials - Community
-- [Increasing wood and ore](Community-Tutorial-Increased-Wood-And-Ore.md)
+- [Increasing wood and ore](Community-Tutorial-Increased-Wood-And-Ore)
 
 ### Config Types
 - [General](General-Configuration)
